@@ -1,0 +1,53 @@
+{
+  "version": "0.26.0",
+  "files": 2061,
+  "unknown_art": [],
+  "unlinked_prompt": [
+    "cradlerail25.png",
+    "doorrest25.png",
+    "doorway25.png",
+    "eastpair25.png",
+    "fracture25.png",
+    "navbridge25.png",
+    "polarward25.png",
+    "readbay25.png",
+    "shelter25.png",
+    "sheltercel25.png",
+    "touchglass25.png",
+    "xshaft25.png"
+  ],
+  "score": [
+    "abyss",
+    "after",
+    "assembly",
+    "home",
+    "hush",
+    "lab",
+    "noir",
+    "pulse",
+    "sea",
+    "signalnight",
+    "theme",
+    "trial"
+  ],
+  "voices": 689,
+  "actors": 17,
+  "samples_revision": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "media": {
+    "二维原画、图集或物件": 1203,
+    "图标": 1,
+    "字体": 4,
+    "项目配乐": 12,
+    "声效或环境音": 152,
+    "合成试音": 689
+  },
+  "commercial_clearance": false,
+  "digest": "8cf3a959a3f558b2765bd26f54f536d77f24f534ed43e14afce28322c0d9f4f5",
+  "same_project_originals": 409,
+  "voice_export_keys": [
+    "66d65a368e602aac51",
+    "b46cc26bed1981e0f1",
+    "e407fb09248b923dcc"
+  ],
+  "archived_only": 686
+}

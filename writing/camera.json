@@ -1,0 +1,24 @@
+{
+  "030": [
+    {
+      "at": 2,
+      "cuts": {
+        "7": "passageguard30"
+      },
+      "until": 8
+    },
+    {
+      "at": 3,
+      "cuts": {
+        "0": "passageguard30"
+      },
+      "until": 4
+    },
+    {
+      "at": 9,
+      "cuts": {
+        "0": "lampside30"
+      }
+    }
+  ]
+}

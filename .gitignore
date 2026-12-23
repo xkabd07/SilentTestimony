@@ -1,0 +1,11 @@
+.godot/
+__pycache__/
+*.pyc
+/out/
+/capture/
+/build/
+/qa/frames/
+/qa/stills/
+/tools/bin/
+/tools/lib/
+.env

@@ -1,0 +1,3686 @@
+{
+  "method": "仅核对本项目本地生成文件的完整字节，保留原图文件名。哈希相同不代表已获商用许可。",
+  "assets": {
+    "aidclaims25.png": {
+      "sha256": "81c494fa425dfce7b4c491d1ecdfc1a432120dd61b323df667e5f803df2a931d",
+      "originals": [
+        "exec-841016f8-20f9-49b2-874a-dd001697d4e8.png"
+      ],
+      "record": "aidclaims25.prompt.json",
+      "recorded_output": "exec-841016f8-20f9-49b2-874a-dd001697d4e8.png",
+      "name_matches": true
+    },
+    "applicant25.png": {
+      "sha256": "343c14d31878077947255d98e0bd487ed9c4fb4ca84bdd7a743858a97adf6fe0",
+      "originals": [
+        "exec-7ccad6e1-cf3e-407a-9c77-344e9fd52e20.png"
+      ],
+      "record": "applicant25.prompt.json",
+      "recorded_output": "exec-7ccad6e1-cf3e-407a-9c77-344e9fd52e20.png",
+      "name_matches": true
+    },
+    "auditgate25.png": {
+      "sha256": "f844295c5fcdb30c8c73e9e3f686b350e66fefc71100f65c324d571195c2a5ad",
+      "originals": [
+        "exec-869e5dbf-ba37-43b3-930c-063b8f1add71.png"
+      ],
+      "record": "auditgate25.prompt.json",
+      "recorded_output": "exec-869e5dbf-ba37-43b3-930c-063b8f1add71.png",
+      "name_matches": true
+    },
+    "auditgate25mid.png": {
+      "sha256": "71f6b4992fbd5b86ac2eeea431de7ab0c48cd16ba5ee9db744dcb440ddff19ea",
+      "originals": [
+        "exec-273761bd-9e1e-4211-b982-d159702eb28f.png"
+      ],
+      "record": "auditgate25mid.prompt.json",
+      "recorded_output": "exec-273761bd-9e1e-4211-b982-d159702eb28f.png",
+      "name_matches": true
+    },
+    "auditgate25speech.png": {
+      "sha256": "ad7453130f2b49470f18032f43d08d202bc793b92223c815d3592e654338dc72",
+      "originals": [
+        "exec-46af7582-0f01-4e62-967d-418099890d87.png"
+      ],
+      "record": "auditgate25speech.prompt.json",
+      "recorded_output": "exec-46af7582-0f01-4e62-967d-418099890d87.png",
+      "name_matches": true
+    },
+    "ballotdoor25.png": {
+      "sha256": "92d04df7a211d15e7fb6fc04fbea802178f7e0c27d5cb5d71acc261afd674d07",
+      "originals": [
+        "exec-bf80b0bb-0c0a-4a09-bcbd-9b8cc71a6311.png"
+      ],
+      "record": "ballotdoor25.prompt.json",
+      "recorded_output": "exec-bf80b0bb-0c0a-4a09-bcbd-9b8cc71a6311.png",
+      "name_matches": true
+    },
+    "baycorrect25.png": {
+      "sha256": "6f67d1c789de9b774dc1e0df78efe9d823dd1ee2af87096b0dddf4d94a35e166",
+      "originals": [
+        "exec-67b8f14f-415a-416c-8522-56d1afc0564e.png"
+      ],
+      "record": "baycorrect25.prompt.json",
+      "recorded_output": "exec-67b8f14f-415a-416c-8522-56d1afc0564e.png",
+      "name_matches": true
+    },
+    "baycourt25.png": {
+      "sha256": "4d5df5c6647ea33dad955d0b2fe4b853239b487499ea8f1df258c22c3bd31e72",
+      "originals": [
+        "exec-0d75974c-f887-49fd-8512-44877ab49c8b.png"
+      ],
+      "record": "baycourt25.prompt.json",
+      "recorded_output": "exec-0d75974c-f887-49fd-8512-44877ab49c8b.png",
+      "name_matches": true
+    },
+    "beforebend25.png": {
+      "sha256": "a8923002ef6ddf1da27a73ce396b75ed848f8dcd29307e6c82c8986f76b75f4d",
+      "originals": [
+        "exec-5b0243a4-b769-4090-a340-064e84fe86e6.png"
+      ],
+      "record": "beforebend25.prompt.json",
+      "recorded_output": "exec-5b0243a4-b769-4090-a340-064e84fe86e6.png",
+      "name_matches": true
+    },
+    "belongings25.png": {
+      "sha256": "03fbb6b91d088db6f850c78a2cc1c70d07938e88bbbb4c09689cb6c93e217286",
+      "originals": [
+        "exec-6df159f9-fe8a-40cb-9503-982a9682e154.png"
+      ],
+      "record": "belongings25.prompt.json",
+      "recorded_output": "exec-6df159f9-fe8a-40cb-9503-982a9682e154.png",
+      "name_matches": true
+    },
+    "benchwet25.png": {
+      "sha256": "e6f2f477bd97ea79e4859cacb37068c8692c430f895a039fa18a3d333ac4754a",
+      "originals": [
+        "exec-1b9b9292-b0e1-4df6-952a-4f75404dd18d.png"
+      ],
+      "record": "benchwet25.prompt.json",
+      "recorded_output": "exec-1b9b9292-b0e1-4df6-952a-4f75404dd18d.png",
+      "name_matches": true
+    },
+    "blackdesk25.png": {
+      "sha256": "07f163db6719dccca47e31d77f98dca34275ca24661028af4e80aa402f040cd3",
+      "originals": [
+        "exec-08735157-c9b5-4838-9f47-1469035a04f9.png"
+      ],
+      "record": "blackdesk25.prompt.json",
+      "recorded_output": "exec-08735157-c9b5-4838-9f47-1469035a04f9.png",
+      "name_matches": true
+    },
+    "blacklift25.png": {
+      "sha256": "7e2f3d3590f53c3ddb2f04c7a24a5bc80421ab11a1883902862674f1ceb92b74",
+      "originals": [
+        "exec-e3fcf4b9-4655-4dcd-8fa4-ecfee9449122.png"
+      ],
+      "record": "blacklift25.prompt.json",
+      "recorded_output": "exec-e3fcf4b9-4655-4dcd-8fa4-ecfee9449122.png",
+      "name_matches": true
+    },
+    "blacklift25speech.png": {
+      "sha256": "516648c720b2e6ee810b0e5352263f0409a1490ae9fd6adfe1c4ed0cd0afbb62",
+      "originals": [
+        "exec-29936aed-2d1b-47f8-afac-8264d1e40248.png"
+      ],
+      "record": "blacklift25speech.prompt.json",
+      "recorded_output": "exec-29936aed-2d1b-47f8-afac-8264d1e40248.png",
+      "name_matches": true
+    },
+    "bookfamily25.png": {
+      "sha256": "910680bd2e42dddf48f6a280b2c56db78d019e32e5b9bae1ea025c84243e706a",
+      "originals": [
+        "exec-8f84e4e8-4a8b-4f17-a54f-e22cbfeb54ce.png"
+      ],
+      "record": "bookfamily25.prompt.json",
+      "recorded_output": "exec-8f84e4e8-4a8b-4f17-a54f-e22cbfeb54ce.png",
+      "name_matches": true
+    },
+    "bookfamily25speech.png": {
+      "sha256": "0464e03ac8d6a97335634d6aa6964307322ea6dcf03eb4dd203cb86426a44110",
+      "originals": [
+        "exec-8108ad1e-1efe-480a-8096-72365846e413.png"
+      ],
+      "record": "bookfamily25speech.prompt.json",
+      "recorded_output": "exec-8108ad1e-1efe-480a-8096-72365846e413.png",
+      "name_matches": true
+    },
+    "brakerack25.png": {
+      "sha256": "9316d46a94cce1b68649096c6e3a9d35f55bb059e637298f643562763b9e06e3",
+      "originals": [
+        "exec-d6d751c5-28a3-4c3a-8595-97029213c767.png"
+      ],
+      "record": "brakerack25.prompt.json",
+      "recorded_output": "exec-d6d751c5-28a3-4c3a-8595-97029213c767.png",
+      "name_matches": true
+    },
+    "brushreturn25.png": {
+      "sha256": "65ed883af323d1f41945a1183b9f1c5e1d13eb49f4dba96638437017959a6153",
+      "originals": [
+        "exec-c95992fd-9cdb-435c-8a1e-9ae8745c2775.png"
+      ],
+      "record": "brushreturn25.prompt.json",
+      "recorded_output": "exec-c95992fd-9cdb-435c-8a1e-9ae8745c2775.png",
+      "name_matches": true
+    },
+    "canalfoot25.png": {
+      "sha256": "201807be283289cf9af4f389b1d4bb3309de180a42da96f8720ba5b5a1b3f6e5",
+      "originals": [
+        "exec-e8474015-085b-4b8d-97af-81713f72bc4d.png"
+      ],
+      "record": "canalfoot25.prompt.json",
+      "recorded_output": "exec-e8474015-085b-4b8d-97af-81713f72bc4d.png",
+      "name_matches": true
+    },
+    "canalpressure25.png": {
+      "sha256": "7658b40e9e3b71045aba8866d06caa9f49d33d66137f41a7e95829df06cf4f10",
+      "originals": [
+        "exec-7eb933d3-ec90-4558-9362-a10b42897866.png"
+      ],
+      "record": "canalpressure25.prompt.json",
+      "recorded_output": "exec-7eb933d3-ec90-4558-9362-a10b42897866.png",
+      "name_matches": true
+    },
+    "canalrepair25.png": {
+      "sha256": "f6b920cffb12bcc68117dee3e64a59456ae2f5c3511698da78773d724075ec5e",
+      "originals": [
+        "exec-bcffc779-0a98-43ac-91ae-37cd57172691.png"
+      ],
+      "record": "canalrepair25.prompt.json",
+      "recorded_output": "exec-bcffc779-0a98-43ac-91ae-37cd57172691.png",
+      "name_matches": true
+    },
+    "canalservice25.png": {
+      "sha256": "fab45dc2802a4fce3191db7c8c3b5b06b5b6f4c866449170e6a0b4fc9a99c575",
+      "originals": [
+        "exec-01e3e425-8e29-4268-89ed-5985b59fbe17.png"
+      ],
+      "record": "canalservice25.prompt.json",
+      "recorded_output": "exec-01e3e425-8e29-4268-89ed-5985b59fbe17.png",
+      "name_matches": true
+    },
+    "canalservice25speech.png": {
+      "sha256": "e7221aae9e45cd1ce233eb1a0c8ec8496c289fd86f2a8812f0df565322500793",
+      "originals": [
+        "exec-f541ffad-7cb5-4728-aa95-d9ffba09a9eb.png"
+      ],
+      "record": "canalservice25speech.prompt.json",
+      "recorded_output": "exec-f541ffad-7cb5-4728-aa95-d9ffba09a9eb.png",
+      "name_matches": true
+    },
+    "canaltest25.png": {
+      "sha256": "b234d317901e98cd29760eb4f33297ee78ae32ab1a8b0180345af883b9ac956a",
+      "originals": [
+        "exec-2a388aed-4629-459c-a797-edd3b7e8919c.png"
+      ],
+      "record": "canaltest25.prompt.json",
+      "recorded_output": "exec-2a388aed-4629-459c-a797-edd3b7e8919c.png",
+      "name_matches": true
+    },
+    "canalwork25.png": {
+      "sha256": "098e30838f717cf0571b4e077d4841e525024844b841e5ce302908634c821861",
+      "originals": [
+        "exec-eebd26fe-fc94-417a-8957-fd7fd73b9157.png"
+      ],
+      "record": "canalwork25.prompt.json",
+      "recorded_output": "exec-eebd26fe-fc94-417a-8957-fd7fd73b9157.png",
+      "name_matches": true
+    },
+    "canalwork25speech.png": {
+      "sha256": "0dc8c9e624e6ac26800ef575db91ad4390a169f0ea11945c7a0c9711d81ddf06",
+      "originals": [
+        "exec-4e351b6a-2e98-40d8-b5bb-fe0c0049c7ce.png"
+      ],
+      "record": "canalwork25speech.prompt.json",
+      "recorded_output": "exec-4e351b6a-2e98-40d8-b5bb-fe0c0049c7ce.png",
+      "name_matches": true
+    },
+    "carefolk25.png": {
+      "sha256": "c7b14db5ef015257c9e2d6800057325da255ac293d229b93822f64512dcaa8e3",
+      "originals": [
+        "exec-8d08976b-1832-4b57-93a3-0c3af81eb5fb.png"
+      ],
+      "record": "carefolk25.prompt.json",
+      "recorded_output": "exec-8d08976b-1832-4b57-93a3-0c3af81eb5fb.png",
+      "name_matches": true
+    },
+    "carefolk25speech.png": {
+      "sha256": "b874de27a3bd19fc5680f9a23c33e55753d99b0047e8b917c2076486adbb195f",
+      "originals": [
+        "exec-450d419d-6b16-4902-9135-c923c2265d61.png"
+      ],
+      "record": "carefolk25speech.prompt.json",
+      "recorded_output": "exec-450d419d-6b16-4902-9135-c923c2265d61.png",
+      "name_matches": true
+    },
+    "chartcrew25.png": {
+      "sha256": "534126b95962c9f9a3baaa72389a44b336f93fdceec7caa68d2066c860ac03e4",
+      "originals": [
+        "exec-2e00fbbc-57af-49e2-988c-e6dec3a6e9e0.png"
+      ],
+      "record": "chartcrew25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "chartcrew25speech.png": {
+      "sha256": "421fced71fd68857e9ed5d0f11de8be08aa62a36fa9a40bda32f44ae6465158f",
+      "originals": [
+        "exec-051a6615-58aa-472d-8089-0ac60a2d3a7b.png"
+      ],
+      "record": "chartcrew25speech.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "checkin25.png": {
+      "sha256": "facfee0d1a7c2a893e80ca4292dd92e5ccb270b8e597438c4fff74b7d5431be5",
+      "originals": [
+        "exec-63996576-1643-42e1-a24a-296c87d39b34.png"
+      ],
+      "record": "checkin25.prompt.json",
+      "recorded_output": "exec-63996576-1643-42e1-a24a-296c87d39b34.png",
+      "name_matches": true
+    },
+    "civics25.png": {
+      "sha256": "737743f8d1b9f06a246036ca5b5f19f104c35de982b67397bb27c39d5a10d3e7",
+      "originals": [
+        "exec-31c86cb9-678b-4e02-8bb1-9e33da2e39f9.png"
+      ],
+      "record": "civics25.prompt.json",
+      "recorded_output": "exec-31c86cb9-678b-4e02-8bb1-9e33da2e39f9.png",
+      "name_matches": true
+    },
+    "civics25speech.png": {
+      "sha256": "9e20f443ca50b807b45e6defe189dd8a09e2916731209a74e2cd22d27ef27002",
+      "originals": [
+        "exec-78f7f960-c461-4ce0-9026-23216a109bc6.png"
+      ],
+      "record": "civics25speech.prompt.json",
+      "recorded_output": "exec-78f7f960-c461-4ce0-9026-23216a109bc6.png",
+      "name_matches": true
+    },
+    "civicstairs25.png": {
+      "sha256": "418c59b1963e0d992e9efe71f6bfacc44d8f9af403b21db863aac85554563764",
+      "originals": [
+        "exec-eb76ad78-4de8-4221-8b9c-c8e2671a4e85.png"
+      ],
+      "record": "civicstairs25.prompt.json",
+      "recorded_output": "exec-eb76ad78-4de8-4221-8b9c-c8e2671a4e85.png",
+      "name_matches": true
+    },
+    "civilwatch25.png": {
+      "sha256": "4039c0061ad9848563816234b149efee32a1b618e6bd62f733d4a0ace92b367e",
+      "originals": [
+        "exec-2d882e58-a039-490d-8fc6-20ef8512b615.png"
+      ],
+      "record": "civilwatch25.prompt.json",
+      "recorded_output": "exec-2d882e58-a039-490d-8fc6-20ef8512b615.png",
+      "name_matches": true
+    },
+    "civilwatch25speech.png": {
+      "sha256": "cd9bff288d79c0828873f23ba56550896dd77493bc8330e71024c9a1558cb5a3",
+      "originals": [
+        "exec-ba969fac-a464-4d0c-ad93-7d4eea3a4fd6.png"
+      ],
+      "record": "civilwatch25speech.prompt.json",
+      "recorded_output": "exec-ba969fac-a464-4d0c-ad93-7d4eea3a4fd6.png",
+      "name_matches": true
+    },
+    "clearance25.png": {
+      "sha256": "f2b253afe2ea9fbbe5b1d70f0bc7d04611d670068fed07612d5dbef8a804113a",
+      "originals": [
+        "exec-3dd04dce-898b-497f-bea1-de8a5758a5b9.png"
+      ],
+      "record": "clearance25.prompt.json",
+      "recorded_output": "exec-3dd04dce-898b-497f-bea1-de8a5758a5b9.png",
+      "name_matches": true
+    },
+    "clerkbay25.png": {
+      "sha256": "4af71ee52caba5fbbd1293f82c1c20dd8aa9c1cf29316b42aabe05b89b983c6e",
+      "originals": [
+        "exec-07bd1b9a-5530-45fd-9671-136336321400.png"
+      ],
+      "record": "clerkbay25.prompt.json",
+      "recorded_output": "exec-07bd1b9a-5530-45fd-9671-136336321400.png",
+      "name_matches": true
+    },
+    "coachcall25.png": {
+      "sha256": "0aa4e5b9304021c789f1bb22cb4a1539125b26cbea53828a7e0a9223448cd474",
+      "originals": [
+        "exec-56fac7f0-42c3-4405-ae15-3b7438db9629.png"
+      ],
+      "record": "coachcall25.prompt.json",
+      "recorded_output": "exec-56fac7f0-42c3-4405-ae15-3b7438db9629.png",
+      "name_matches": true
+    },
+    "coachcall25speech.png": {
+      "sha256": "3435230dba70033720e70e68b5fa3eb9101b21b91bd09b26f7be0919f065f2d4",
+      "originals": [
+        "exec-cfa725a7-1619-484f-ba69-4f256b89fc36.png"
+      ],
+      "record": "coachcall25speech.prompt.json",
+      "recorded_output": "exec-cfa725a7-1619-484f-ba69-4f256b89fc36.png",
+      "name_matches": true
+    },
+    "correction25.png": {
+      "sha256": "3023b9709f5d64c13f2e2c37eb705a751a3eb6540c1688f765804719a6e91a22",
+      "originals": [
+        "exec-c49f2165-6314-4e9d-a8ce-00ed6d2004b2.png"
+      ],
+      "record": "correction25.prompt.json",
+      "recorded_output": "exec-c49f2165-6314-4e9d-a8ce-00ed6d2004b2.png",
+      "name_matches": true
+    },
+    "correction25speech.png": {
+      "sha256": "a0d9d95be234960f0cb81782fef65abf974163b2e87549f684b6ebb9a1cd480e",
+      "originals": [
+        "exec-db02dc21-3d9c-4aa0-bbcf-3886353fbee8.png"
+      ],
+      "record": "correction25speech.prompt.json",
+      "recorded_output": "exec-db02dc21-3d9c-4aa0-bbcf-3886353fbee8.png",
+      "name_matches": true
+    },
+    "cotbare25.png": {
+      "sha256": "795324c6326a7d004b59e0363f10a3771b5e85a4ff68015ee88ed366c0e83c57",
+      "originals": [
+        "exec-58f5afb2-c0d8-4193-bb5f-88ce4b691d42.png"
+      ],
+      "record": "cotbare25.prompt.json",
+      "recorded_output": "exec-58f5afb2-c0d8-4193-bb5f-88ce4b691d42.png",
+      "name_matches": true
+    },
+    "cotbasin25.png": {
+      "sha256": "eb5360bd026a9d5242144942030c4c3578a3b408703cdf10d57ca8b7faff64de",
+      "originals": [
+        "exec-b6f1e467-18f2-48c6-80d6-4ffe37440481.png"
+      ],
+      "record": "cotbasin25.prompt.json",
+      "recorded_output": "exec-b6f1e467-18f2-48c6-80d6-4ffe37440481.png",
+      "name_matches": true
+    },
+    "cotbrace25.png": {
+      "sha256": "bc35a6c5cbc0dbbe9143ff46cfdfecb2e5a173880ff01b35ac97607f3cdc6b4f",
+      "originals": [
+        "exec-770c1cf5-e483-44a5-a78d-f0b8ec861587.png"
+      ],
+      "record": "cotbrace25.prompt.json",
+      "recorded_output": "exec-770c1cf5-e483-44a5-a78d-f0b8ec861587.png",
+      "name_matches": true
+    },
+    "cotcord25.png": {
+      "sha256": "ffdbef088b7ab3f34d6195b56cabc699659454119baf36afc7471b95510cd769",
+      "originals": [
+        "exec-0422f30b-348a-44f3-8d46-f81f6d1e1624.png"
+      ],
+      "record": "cotcord25.prompt.json",
+      "recorded_output": "exec-0422f30b-348a-44f3-8d46-f81f6d1e1624.png",
+      "name_matches": true
+    },
+    "cotdrip25.png": {
+      "sha256": "a60940ce59ee0ca31991d911d3903413a11528d73ea03865af34dd3767458a2b",
+      "originals": [
+        "exec-28379e8a-5a0c-4aa0-87f4-fcffe2c4beda.png"
+      ],
+      "record": "cotdrip25.prompt.json",
+      "recorded_output": "exec-28379e8a-5a0c-4aa0-87f4-fcffe2c4beda.png",
+      "name_matches": true
+    },
+    "cotgive25.png": {
+      "sha256": "c8e1df37892dcfd9722586bd69841d87ac73782ff1ca0618ee7f6fb852b8796b",
+      "originals": [
+        "exec-5b6bcbd4-2803-4ba1-a4f3-979a2982e6b5.png"
+      ],
+      "record": "cotgive25.prompt.json",
+      "recorded_output": "exec-5b6bcbd4-2803-4ba1-a4f3-979a2982e6b5.png",
+      "name_matches": true
+    },
+    "cotlid25.png": {
+      "sha256": "7d47dd5337cd5d9f0636159e2ba90ca2416927b1e4fcc7d89d3ed52917aa82f7",
+      "originals": [
+        "exec-314da8ec-84ca-4ea0-9f51-26c52edf7e7f.png"
+      ],
+      "record": "cotlid25.prompt.json",
+      "recorded_output": "exec-314da8ec-84ca-4ea0-9f51-26c52edf7e7f.png",
+      "name_matches": true
+    },
+    "cotlisten25.png": {
+      "sha256": "e48a0ab98c2f28c23acb51ed08d6b1cbce828b7568a6f254537bd3f294081a38",
+      "originals": [
+        "exec-c6b51968-7be1-4d5a-ad90-5b5238684571.png"
+      ],
+      "record": "cotlisten25.prompt.json",
+      "recorded_output": "exec-c6b51968-7be1-4d5a-ad90-5b5238684571.png",
+      "name_matches": true
+    },
+    "cotquiet25.png": {
+      "sha256": "efddf983f49b00e947e65f1fd9de1fffa97b0e6aec809417171e58e4c2165ea1",
+      "originals": [
+        "exec-0cb0969f-4710-45a9-a7c4-5ced4b5ab959.png"
+      ],
+      "record": "cotquiet25.prompt.json",
+      "recorded_output": "exec-0cb0969f-4710-45a9-a7c4-5ced4b5ab959.png",
+      "name_matches": true
+    },
+    "cotseal25.png": {
+      "sha256": "6c1c5a289392f64a50e515bda0fc65f233003565ecb28715092cc75f6daa1b0a",
+      "originals": [
+        "exec-66351442-bda4-48c8-b4c9-4b932fd6cd43.png"
+      ],
+      "record": "cotseal25.prompt.json",
+      "recorded_output": "exec-66351442-bda4-48c8-b4c9-4b932fd6cd43.png",
+      "name_matches": true
+    },
+    "cotside25.png": {
+      "sha256": "815ba1a26e18dadf28acac5b1a7dce610a221bb1e488dfbc95b6eb0ccecfe220",
+      "originals": [
+        "exec-4473f9a4-7ca2-4ef7-83d7-9f9e9089a449.png"
+      ],
+      "record": "cotside25.prompt.json",
+      "recorded_output": "exec-4473f9a4-7ca2-4ef7-83d7-9f9e9089a449.png",
+      "name_matches": true
+    },
+    "cotsign25.png": {
+      "sha256": "7bc3c2a751868d3156dcd82abb9fed6c102032c6c0af442c042184bcbc62ba76",
+      "originals": [
+        "exec-f2c9e721-e753-4b40-8210-359755b88b9c.png"
+      ],
+      "record": "cotsign25.prompt.json",
+      "recorded_output": "exec-f2c9e721-e753-4b40-8210-359755b88b9c.png",
+      "name_matches": true
+    },
+    "cotslip25.png": {
+      "sha256": "6c935fb1ee01845acdd386369253a4a66a375794ef116485de23e9ce9f4b1ad4",
+      "originals": [
+        "exec-e000ee5b-dd12-4dec-a0ec-a5a2f7b70d1c.png"
+      ],
+      "record": "cotslip25.prompt.json",
+      "recorded_output": "exec-e000ee5b-dd12-4dec-a0ec-a5a2f7b70d1c.png",
+      "name_matches": true
+    },
+    "cottell25.png": {
+      "sha256": "6268dd4e0cd12b4e509ce20882ec5af8aa5c6a05ef8ef0ab65a69f17661e1780",
+      "originals": [
+        "exec-b275f1c1-a82e-410a-b562-ba910bb66ed8.png"
+      ],
+      "record": "cottell25.prompt.json",
+      "recorded_output": "exec-b275f1c1-a82e-410a-b562-ba910bb66ed8.png",
+      "name_matches": true
+    },
+    "countersealed25.png": {
+      "sha256": "70fbf37570cd77ad5866a028fd8bcfdd2dffdfa158834477ff8d90c446f8dd0c",
+      "originals": [
+        "exec-32911cdc-2a6b-47be-8dfc-04004685e810.png"
+      ],
+      "record": "countersealed25.prompt.json",
+      "recorded_output": "exec-32911cdc-2a6b-47be-8dfc-04004685e810.png",
+      "name_matches": true
+    },
+    "countervacant25.png": {
+      "sha256": "df5fbdfbda7fed32ce2e7384cee6d1f119a523f308428ab9d591f5f9eae8f93a",
+      "originals": [
+        "exec-935e2902-3b67-4144-99c2-2694b1ef725b.png"
+      ],
+      "record": "countervacant25.prompt.json",
+      "recorded_output": "exec-935e2902-3b67-4144-99c2-2694b1ef725b.png",
+      "name_matches": true
+    },
+    "courtcrew25.png": {
+      "sha256": "e21eb5c884e3f1f3f77ebebf73db4d8921ff4b0deb7e75366a965a82a4fad924",
+      "originals": [
+        "exec-9d946626-f8a2-4123-b564-e349dcd2a970.png"
+      ],
+      "record": "courtcrew25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "courtcrew25speech.png": {
+      "sha256": "7ffcef81e6e19d26746cea9bf897bcbec57aaf537d1df98f9832e818c7f123b9",
+      "originals": [
+        "exec-9842a0bd-7eb4-4d2b-9484-ac917e65e958.png"
+      ],
+      "record": "courtcrew25speech.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "courtslip25.png": {
+      "sha256": "cb97f478769f1567edac6f47cc8df91b7317f05cf0856202502ee4f6e8fa9b68",
+      "originals": [
+        "exec-6dc6f004-b60f-469b-a2dc-352ad19b2a0c.png"
+      ],
+      "record": "courtslip25.prompt.json",
+      "recorded_output": "exec-6dc6f004-b60f-469b-a2dc-352ad19b2a0c.png",
+      "name_matches": true
+    },
+    "courtyard25.png": {
+      "sha256": "97d489592209b3fa3550a624855a10b14aea10b6fc9f66c24316b5581a88fe8a",
+      "originals": [
+        "exec-0faf197b-9d84-443c-ba2d-b93abd1058f1.png"
+      ],
+      "record": "courtyard25.prompt.json",
+      "recorded_output": "exec-0faf197b-9d84-443c-ba2d-b93abd1058f1.png",
+      "name_matches": true
+    },
+    "coverdesk25.png": {
+      "sha256": "431d39f1124f079d3fb88a7859dd41c8eb0203b0f70b5bbf0385ca547b694bb0",
+      "originals": [
+        "exec-d41a0fd2-92a7-401a-ac31-b3db8f8065e3.png"
+      ],
+      "record": "coverdesk25.prompt.json",
+      "recorded_output": "exec-d41a0fd2-92a7-401a-ac31-b3db8f8065e3.png",
+      "name_matches": true
+    },
+    "cradlerail25.png": {
+      "sha256": "f0caff5a5845448ea22497a5680bf28f2fe7d8360eaa19c3a5e189afc9b7b682",
+      "originals": [
+        "exec-c76ab981-c046-482e-8b0a-0e6c29c4ec1d.png"
+      ],
+      "record": null,
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "darkneighbors25.png": {
+      "sha256": "c5e261356c966ca1a001f21ce4a74b2e77a082770556a050b0762db5f395a613",
+      "originals": [
+        "exec-cfb46663-6870-458e-8c82-25ef9de49a85.png"
+      ],
+      "record": "darkneighbors25.prompt.json",
+      "recorded_output": "exec-cfb46663-6870-458e-8c82-25ef9de49a85.png",
+      "name_matches": true
+    },
+    "darkneighbors25speech.png": {
+      "sha256": "b79f69acbd1b6fcec7d418f3598bba95375b13af7a5b7a84329f97109e3e538f",
+      "originals": [
+        "exec-66cc0789-288d-4a36-848c-f19f2905e9d5.png"
+      ],
+      "record": "darkneighbors25speech.prompt.json",
+      "recorded_output": "exec-66cc0789-288d-4a36-848c-f19f2905e9d5.png",
+      "name_matches": true
+    },
+    "darkstreet25.png": {
+      "sha256": "590b3d5aaea0d6e6fc22061ed854c84d3754249daf05b9044f5e806f6fdbe01e",
+      "originals": [
+        "exec-4724bcb7-64dd-4fc7-9687-06146f429629.png"
+      ],
+      "record": "darkstreet25.prompt.json",
+      "recorded_output": "exec-4724bcb7-64dd-4fc7-9687-06146f429629.png",
+      "name_matches": true
+    },
+    "darktower25.png": {
+      "sha256": "17a32f53d82eeb2d8ca06a7860ec97ea0c22c94abf3e590ecce7cf7e01d8b4ff",
+      "originals": [
+        "exec-11ed9bc0-7ea9-499a-a13c-9d7dc21b643a.png"
+      ],
+      "record": "darktower25.prompt.json",
+      "recorded_output": "exec-11ed9bc0-7ea9-499a-a13c-9d7dc21b643a.png",
+      "name_matches": true
+    },
+    "delegates25.png": {
+      "sha256": "7c0d159a602baa9c5a6001fcbbe0bd8c2daecd9328a5c27bd5a83c918e543f74",
+      "originals": [
+        "exec-a8ecdde5-17bb-40bf-a0c0-ab4b10bd4e5d.png"
+      ],
+      "record": "delegates25.prompt.json",
+      "recorded_output": "exec-a8ecdde5-17bb-40bf-a0c0-ab4b10bd4e5d.png",
+      "name_matches": true
+    },
+    "delegates25speech.png": {
+      "sha256": "459a7b0f1563d191b6068a192f3b78fbc05833c03acb84b5f2d7c93eecea4fd0",
+      "originals": [
+        "exec-6d8e42b3-9642-4b5e-819c-ad00710d6664.png"
+      ],
+      "record": "delegates25speech.prompt.json",
+      "recorded_output": "exec-6d8e42b3-9642-4b5e-819c-ad00710d6664.png",
+      "name_matches": true
+    },
+    "delivered25.png": {
+      "sha256": "d069fbd2eaee0fc1621d6b9a9c494b67e2509e86afc8d5d87a08fbb02f5c238f",
+      "originals": [
+        "exec-277eeabb-e06b-49a5-a92c-33068331f4e0.png"
+      ],
+      "record": "delivered25.prompt.json",
+      "recorded_output": "exec-277eeabb-e06b-49a5-a92c-33068331f4e0.png",
+      "name_matches": true
+    },
+    "deputies25.png": {
+      "sha256": "399ade98b7f3a47fbc7dea63928f969f211eede1cdd33d9ae085ed882b313bca",
+      "originals": [
+        "exec-5f8dbb21-dc6d-4ff6-861f-80c99eb18f6e.png"
+      ],
+      "record": "deputies25.prompt.json",
+      "recorded_output": "exec-5f8dbb21-dc6d-4ff6-861f-80c99eb18f6e.png",
+      "name_matches": true
+    },
+    "deputies25speech.png": {
+      "sha256": "31c130feaac994037cb68eb1642524a0e2e5c3b9af47fda1763ce20350e2791e",
+      "originals": [
+        "exec-f13e0e77-6b92-43f2-b294-79e9a508677e.png"
+      ],
+      "record": "deputies25speech.prompt.json",
+      "recorded_output": "exec-f13e0e77-6b92-43f2-b294-79e9a508677e.png",
+      "name_matches": true
+    },
+    "dockaid25.png": {
+      "sha256": "68b45f4458c83e503373e85ce4aa4b4519b8e597a9ce2aa390da2e26566cfb41",
+      "originals": [
+        "exec-e9befcfd-e3c7-450f-a9c1-9f5975cb009b.png"
+      ],
+      "record": "dockaid25.prompt.json",
+      "recorded_output": "exec-e9befcfd-e3c7-450f-a9c1-9f5975cb009b.png",
+      "name_matches": true
+    },
+    "dockcivic25.png": {
+      "sha256": "f0133e2980e43fb91c32540d337db67da02d3076d4bc7566647af7292b1476d4",
+      "originals": [
+        "exec-d5d7350c-047c-453a-9e35-181e4ed5fdf2.png"
+      ],
+      "record": "dockcivic25.prompt.json",
+      "recorded_output": "exec-d5d7350c-047c-453a-9e35-181e4ed5fdf2.png",
+      "name_matches": true
+    },
+    "dockcivic25speech.png": {
+      "sha256": "654d1d6e93ac902bf53eaf5cc2269f78fe4e0c841ff73ffe3263f942a0fa75c1",
+      "originals": [
+        "exec-89842249-ac3c-4405-9d90-8f1230383e8e.png"
+      ],
+      "record": "dockcivic25speech.prompt.json",
+      "recorded_output": "exec-89842249-ac3c-4405-9d90-8f1230383e8e.png",
+      "name_matches": true
+    },
+    "docket25.png": {
+      "sha256": "aa61b0ebfee1e8523de40085decfc289dc39fcc6ccb1fba53da3fd4bba70a12f",
+      "originals": [
+        "exec-526b2ca5-58d0-4c95-b000-bfd6445cbac2.png"
+      ],
+      "record": "docket25.prompt.json",
+      "recorded_output": "exec-526b2ca5-58d0-4c95-b000-bfd6445cbac2.png",
+      "name_matches": true
+    },
+    "docket25speech.png": {
+      "sha256": "69ec56852e280cd170231f4eac8aa0c640a8e6ebfd1220126792f441cfcaefe8",
+      "originals": [
+        "exec-b339ba8c-3a65-479a-9d07-ac5e54d8fece.png"
+      ],
+      "record": "docket25speech.prompt.json",
+      "recorded_output": "exec-b339ba8c-3a65-479a-9d07-ac5e54d8fece.png",
+      "name_matches": true
+    },
+    "dockhands25.png": {
+      "sha256": "17c270894a9df4b1de7492d562bcd43fd23806c7e384ca4915ad848d267b2f06",
+      "originals": [
+        "exec-8c60e6c0-60ac-409d-bd62-fa0e292a1f93.png"
+      ],
+      "record": "dockhands25.prompt.json",
+      "recorded_output": "exec-8c60e6c0-60ac-409d-bd62-fa0e292a1f93.png",
+      "name_matches": true
+    },
+    "dockhands25speech.png": {
+      "sha256": "18eefa638a3ed6f490389f4097bcd5617996d2700312b9f074fe4c8959c1ff36",
+      "originals": [
+        "exec-0b3f3d18-d4d8-44ad-a96d-2a11a084d358.png"
+      ],
+      "record": "dockhands25speech.prompt.json",
+      "recorded_output": "exec-0b3f3d18-d4d8-44ad-a96d-2a11a084d358.png",
+      "name_matches": true
+    },
+    "doorfoot25.png": {
+      "sha256": "35d6af99fe05e603cac312d9b0e47bb2fae282698ee80c73301ee88924d15525",
+      "originals": [
+        "exec-5072ba66-76f5-494c-8c6a-de8d6fe8ba23.png"
+      ],
+      "record": "doorfoot25.prompt.json",
+      "recorded_output": "exec-5072ba66-76f5-494c-8c6a-de8d6fe8ba23.png",
+      "name_matches": true
+    },
+    "doormend25.png": {
+      "sha256": "2e5d523e08681e504ad4de5e81d6078ac74becb525cac32d024cae8c19500630",
+      "originals": [
+        "exec-7136e514-85b8-4a68-896c-12222f88678a.png"
+      ],
+      "record": "doormend25.prompt.json",
+      "recorded_output": "exec-7136e514-85b8-4a68-896c-12222f88678a.png",
+      "name_matches": true
+    },
+    "doorrest25.png": {
+      "sha256": "5b0be706247c172a0e638c4afc752e2ba98d369d6f82044858138e01d896d739",
+      "originals": [
+        "exec-0d5cefe1-f352-44cb-809c-b73002e2f760.png"
+      ],
+      "record": null,
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "doorway25.png": {
+      "sha256": "a1802135d8167e4ce515cb8a91721422d39aef6e489d199d9ec719ffb87430af",
+      "originals": [
+        "exec-cccbe9e8-5a3a-4151-8581-7bf3f7163ed5.png"
+      ],
+      "record": null,
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "drywell25.png": {
+      "sha256": "bf05811fe9eea2ec0c89a0a0d2823e8b6069f8393e303dc0ccc6391001a0a448",
+      "originals": [
+        "exec-5e5142d7-8daf-41a8-91cf-6eb8cb5252b8.png"
+      ],
+      "record": "drywell25.prompt.json",
+      "recorded_output": "exec-5e5142d7-8daf-41a8-91cf-6eb8cb5252b8.png",
+      "name_matches": true
+    },
+    "dyecourt25.png": {
+      "sha256": "de846f1a9630c02a5a8ba6abd82a522dd144a2c66acf680918af69a7043f8921",
+      "originals": [
+        "exec-7ae656d6-9e7f-4f03-a3f7-8fd99e5d9bbd.png"
+      ],
+      "record": "dyecourt25.prompt.json",
+      "recorded_output": "exec-7ae656d6-9e7f-4f03-a3f7-8fd99e5d9bbd.png",
+      "name_matches": true
+    },
+    "dyecourt25speech.png": {
+      "sha256": "572556bd9e00ef489e8f0f5d88c253040315597fac4c82529b467bc5b2b4da56",
+      "originals": [
+        "exec-2ea3ae9f-420a-4c17-a28a-f505ccb0bd83.png"
+      ],
+      "record": "dyecourt25speech.prompt.json",
+      "recorded_output": "exec-2ea3ae9f-420a-4c17-a28a-f505ccb0bd83.png",
+      "name_matches": true
+    },
+    "eastclock25.png": {
+      "sha256": "8e22c67b239f42db9dac1cd036f1533654cf503dd654033b64e8fe3c9cc98a96",
+      "originals": [
+        "exec-c4431346-ec56-42e0-88e8-5fffee5d067b.png"
+      ],
+      "record": "eastclock25.prompt.json",
+      "recorded_output": "exec-c4431346-ec56-42e0-88e8-5fffee5d067b.png",
+      "name_matches": true
+    },
+    "eastgate25.png": {
+      "sha256": "ffdae37b0b761346cb88167b04458b5a73a11f35185c1728f96077eb523eb285",
+      "originals": [
+        "exec-48067373-2fb9-4d37-be3e-30776a640d81.png"
+      ],
+      "record": "eastgate25.prompt.json",
+      "recorded_output": "exec-48067373-2fb9-4d37-be3e-30776a640d81.png",
+      "name_matches": true
+    },
+    "eastnight25.png": {
+      "sha256": "3a08692506120f11e67045395737bacc20ba4227400500a3c6e1059d0a7b7962",
+      "originals": [
+        "exec-4d4fe449-dd8b-4049-8e1c-10fa68936393.png"
+      ],
+      "record": "eastnight25.prompt.json",
+      "recorded_output": "exec-4d4fe449-dd8b-4049-8e1c-10fa68936393.png",
+      "name_matches": true
+    },
+    "eastnight25speech.png": {
+      "sha256": "629247dadc57a2df6c7e17210573e7c1d64e9232752cbe283b732ffd8dc6666d",
+      "originals": [
+        "exec-4b3ae85a-33d8-49fc-8a89-2f3be4214290.png"
+      ],
+      "record": "eastnight25speech.prompt.json",
+      "recorded_output": "exec-4b3ae85a-33d8-49fc-8a89-2f3be4214290.png",
+      "name_matches": true
+    },
+    "eastpair25.png": {
+      "sha256": "b24e0e44f9e16478a5cfbb0257cb866e7ce4afcc64faadcfc2ac076fce841a53",
+      "originals": [
+        "exec-e6eea733-1c8b-49af-a5f8-4a6eeb0c9bce.png"
+      ],
+      "record": null,
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "eastpier25.png": {
+      "sha256": "61eac780f18eaa12565028d8eeaec5c9e1ad4662157b3683eee945f84c305286",
+      "originals": [
+        "exec-cbacf5bc-30e2-4d95-9222-4a298693c6b6.png"
+      ],
+      "record": "eastpier25.prompt.json",
+      "recorded_output": "exec-cbacf5bc-30e2-4d95-9222-4a298693c6b6.png",
+      "name_matches": true
+    },
+    "elbow25.png": {
+      "sha256": "13b4450c9eae5e5b456b7303188569440a9a1ee742faa6d6722ff80da45919e2",
+      "originals": [
+        "exec-2086493d-005d-495e-a166-c9d60900253f.png"
+      ],
+      "record": "elbow25.prompt.json",
+      "recorded_output": "exec-2086493d-005d-495e-a166-c9d60900253f.png",
+      "name_matches": true
+    },
+    "emergency25.png": {
+      "sha256": "7a11a399e87b71cfd5172ce8160505cf0bf7e8442ef612baba6b4d24bc8c4ba0",
+      "originals": [
+        "exec-a15a0438-611b-4d3f-ac5d-1d5da219433a.png"
+      ],
+      "record": "emergency25.prompt.json",
+      "recorded_output": "exec-a15a0438-611b-4d3f-ac5d-1d5da219433a.png",
+      "name_matches": true
+    },
+    "emergentmail25.png": {
+      "sha256": "22fa3f043465c75f6dcaa81cf7d401ebc26501e6ff945227d678bfb30f322351",
+      "originals": [
+        "exec-5582d8ef-a5b6-4cd5-a20c-97d37bfbaa35.png"
+      ],
+      "record": "emergentmail25.prompt.json",
+      "recorded_output": "exec-5582d8ef-a5b6-4cd5-a20c-97d37bfbaa35.png",
+      "name_matches": true
+    },
+    "exhibithall25.png": {
+      "sha256": "c236fbd6e45d67e485a73acf4d2540e5726509f801893db1504d590116235c6e",
+      "originals": [
+        "exec-22aca25a-c93b-4c11-a0a8-b03f412c1953.png"
+      ],
+      "record": "exhibithall25.prompt.json",
+      "recorded_output": "exec-22aca25a-c93b-4c11-a0a8-b03f412c1953.png",
+      "name_matches": true
+    },
+    "ferryturn25.png": {
+      "sha256": "4c69a9e029b52ba50a80c6a6f4bcfed3fe0de582cd981583a9732ef659038b61",
+      "originals": [
+        "exec-931be18c-8b04-453d-b847-5df181f1cd00.png"
+      ],
+      "record": "ferryturn25.prompt.json",
+      "recorded_output": "exec-931be18c-8b04-453d-b847-5df181f1cd00.png",
+      "name_matches": true
+    },
+    "firstslip25.png": {
+      "sha256": "c0705efe951b201c6afb568346952247cd1d11fcad594e8cbbeb1e9f091cbc10",
+      "originals": [
+        "exec-e2074389-ba07-4103-b5d9-b9ad63a3b5c4.png"
+      ],
+      "record": "firstslip25.prompt.json",
+      "recorded_output": "exec-e2074389-ba07-4103-b5d9-b9ad63a3b5c4.png",
+      "name_matches": true
+    },
+    "firstslip25speech.png": {
+      "sha256": "8e9f4ff32a8da79cae4b877bd98ebcb2685d78597ffaddd52fcc6f55f1dfa61b",
+      "originals": [
+        "exec-b4db5c84-8054-4066-a5f2-86a7de01480e.png"
+      ],
+      "record": "firstslip25speech.prompt.json",
+      "recorded_output": "exec-b4db5c84-8054-4066-a5f2-86a7de01480e.png",
+      "name_matches": true
+    },
+    "fishcel25.png": {
+      "sha256": "cf28044f28abb092e7e3dd1fe935af1f4bf0c9cc153ac8bd9c04e14fe71696f8",
+      "originals": [
+        "exec-91b8c430-7375-4a7f-9cc4-d6c2fa697388.png"
+      ],
+      "record": "fishcel25.prompt.json",
+      "recorded_output": "exec-91b8c430-7375-4a7f-9cc4-d6c2fa697388.png",
+      "name_matches": true
+    },
+    "fleetdesk25.png": {
+      "sha256": "08b14541436f49b5946d3fcf6204fb0abe168dda824569d67e023c0b15297f82",
+      "originals": [
+        "exec-08f00e8d-3043-4a89-89de-0bbcd7f8aced.png"
+      ],
+      "record": "fleetdesk25.prompt.json",
+      "recorded_output": "exec-08f00e8d-3043-4a89-89de-0bbcd7f8aced.png",
+      "name_matches": true
+    },
+    "fleetout25.png": {
+      "sha256": "f4463b04d7dbb46897980c200953c377723762cc379194439b2997e2ad4280a5",
+      "originals": [
+        "exec-40e0657e-2568-43e5-aeb1-a408ba87a2c3.png"
+      ],
+      "record": "fleetout25.prompt.json",
+      "recorded_output": "exec-40e0657e-2568-43e5-aeb1-a408ba87a2c3.png",
+      "name_matches": true
+    },
+    "floodreel25.png": {
+      "sha256": "bcf9c35e6a1ab07d79b486207953a9994a4ffcc91ecfc146dc26a8ca360c7153",
+      "originals": [
+        "exec-a197bab8-9a6b-49fe-98d8-59fdce3d8de4.png"
+      ],
+      "record": "floodreel25.prompt.json",
+      "recorded_output": "exec-a197bab8-9a6b-49fe-98d8-59fdce3d8de4.png",
+      "name_matches": true
+    },
+    "floorlisten25.png": {
+      "sha256": "3ab8c1a08c18be76fd1725a6c5cf91e153f2c766e9a38aa7035dabd7db890365",
+      "originals": [
+        "exec-addc0146-f432-4d7e-ac5e-65303d9b135f.png"
+      ],
+      "record": "floorlisten25.prompt.json",
+      "recorded_output": "exec-addc0146-f432-4d7e-ac5e-65303d9b135f.png",
+      "name_matches": true
+    },
+    "foursleeves25.png": {
+      "sha256": "259c68f86f59df32c6b96b07392db2239015ffdf57c4b758b1ba6575ef62d92c",
+      "originals": [
+        "exec-9860e2f7-8582-4c65-bdba-01e88888a47d.png"
+      ],
+      "record": "foursleeves25.prompt.json",
+      "recorded_output": "exec-9860e2f7-8582-4c65-bdba-01e88888a47d.png",
+      "name_matches": true
+    },
+    "fracture25.png": {
+      "sha256": "7b89009fa5e8bf14ff6b4f3a4a6bc149f3a9b6beedf5321284dbbb27eb72380f",
+      "originals": [
+        "exec-169dd74f-0395-456d-9e95-e04ada8f751a.png"
+      ],
+      "record": null,
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "freightramp25.png": {
+      "sha256": "877965cbf295e9c27d4b2b994c536402745fb16695bab78008047db116be2824",
+      "originals": [
+        "exec-1652d3d3-23d1-496b-831c-8caec8fc5b1f.png"
+      ],
+      "record": "freightramp25.prompt.json",
+      "recorded_output": "exec-1652d3d3-23d1-496b-831c-8caec8fc5b1f.png",
+      "name_matches": true
+    },
+    "freightshift25.png": {
+      "sha256": "c84f5d1701f17c196874662811600e9af715f957cc23aa69169e8ce6a5ed1f9c",
+      "originals": [
+        "exec-a0102ab9-11ee-43c7-871a-6cf5065171db.png"
+      ],
+      "record": "freightshift25.prompt.json",
+      "recorded_output": "exec-a0102ab9-11ee-43c7-871a-6cf5065171db.png",
+      "name_matches": true
+    },
+    "freightshift25speech.png": {
+      "sha256": "8da7a44e7eca8f4bca7d413c71b1478f409ea38b9ac6f36be53b776bb3cb0e3a",
+      "originals": [
+        "exec-5f559802-03d5-40dd-aa15-8aa891e72b72.png"
+      ],
+      "record": "freightshift25speech.prompt.json",
+      "recorded_output": "exec-5f559802-03d5-40dd-aa15-8aa891e72b72.png",
+      "name_matches": true
+    },
+    "frostbench25.png": {
+      "sha256": "798df3f58698d5a4ccc1bec15d0151ae4f4e5c7bd276a55955b7784d25a2b223",
+      "originals": [
+        "exec-ebb30af6-d347-44a4-a020-8a0b146e010a.png"
+      ],
+      "record": "frostbench25.prompt.json",
+      "recorded_output": "exec-ebb30af6-d347-44a4-a020-8a0b146e010a.png",
+      "name_matches": true
+    },
+    "frostcourt25.png": {
+      "sha256": "183f59a0051f7c8a22a3b4019cc18ca444c36eaa9eb21a61287f37c10a2f105c",
+      "originals": [
+        "exec-03d6ca7c-7e64-4839-84c6-7c1a6315197a.png"
+      ],
+      "record": "frostcourt25.prompt.json",
+      "recorded_output": "exec-03d6ca7c-7e64-4839-84c6-7c1a6315197a.png",
+      "name_matches": true
+    },
+    "frostcourt25speech.png": {
+      "sha256": "bd21cf05ce47e15be80b10fd57cf691497cfa1af1c7caff3fb53a6e6b4563496",
+      "originals": [
+        "exec-8e9c4100-8ba4-43ac-8099-24fba54c126e.png"
+      ],
+      "record": "frostcourt25speech.prompt.json",
+      "recorded_output": "exec-8e9c4100-8ba4-43ac-8099-24fba54c126e.png",
+      "name_matches": true
+    },
+    "frostdock25.png": {
+      "sha256": "b027101317a7d03aaf8012a286777374ebc1e7731f0a49243ad98fe8940aae46",
+      "originals": [
+        "exec-bd2dc74b-49a7-4047-809e-d5c5a5cc3e46.png"
+      ],
+      "record": "frostdock25.prompt.json",
+      "recorded_output": "exec-bd2dc74b-49a7-4047-809e-d5c5a5cc3e46.png",
+      "name_matches": true
+    },
+    "frostlane25.png": {
+      "sha256": "c4c75bba7b2b69230aaea3df7809fbab8460003ed04b70a05e554af122e67917",
+      "originals": [
+        "exec-ad0a97dd-a21e-4de0-b483-54be4cc6a420.png"
+      ],
+      "record": "frostlane25.prompt.json",
+      "recorded_output": "exec-ad0a97dd-a21e-4de0-b483-54be4cc6a420.png",
+      "name_matches": true
+    },
+    "froststaff25.png": {
+      "sha256": "577256e827214e398e4d698831c77d1825b4d7c8a6dad45c4eb3c58999480430",
+      "originals": [
+        "exec-4aa918b2-91cd-44f9-b4b0-c57787202e7a.png"
+      ],
+      "record": "froststaff25.prompt.json",
+      "recorded_output": "exec-4aa918b2-91cd-44f9-b4b0-c57787202e7a.png",
+      "name_matches": true
+    },
+    "froststaff25speech.png": {
+      "sha256": "eeebc1430b270f19fd7a0ed2277a437776461f2803c905d38fcfb15021a44482",
+      "originals": [
+        "exec-b6e037a4-d62f-4224-afad-d862ab7efeef.png"
+      ],
+      "record": "froststaff25speech.prompt.json",
+      "recorded_output": "exec-b6e037a4-d62f-4224-afad-d862ab7efeef.png",
+      "name_matches": true
+    },
+    "greytable25.png": {
+      "sha256": "35c9ad6198178d21c5784fa5707ffd65c85fc496703d63a97b588c9927dbf7cb",
+      "originals": [
+        "exec-71f5f36c-197f-454f-987d-2fe010841791.png"
+      ],
+      "record": "greytable25.prompt.json",
+      "recorded_output": "exec-71f5f36c-197f-454f-987d-2fe010841791.png",
+      "name_matches": true
+    },
+    "halfsleeve25.png": {
+      "sha256": "94ec9081ee047d44b26c1d76b1b69187ce7548ccc50d9187ccbfcb6e381b005a",
+      "originals": [
+        "exec-af3aeed4-a4d7-4336-aa18-8c54281ff3bb.png"
+      ],
+      "record": "halfsleeve25.prompt.json",
+      "recorded_output": "exec-af3aeed4-a4d7-4336-aa18-8c54281ff3bb.png",
+      "name_matches": true
+    },
+    "handover25.png": {
+      "sha256": "3b084089eb5cf636ab40e41a2ff51f432c16123b0cdb4586468599f0767371f3",
+      "originals": [
+        "exec-77465ee1-2d99-41ae-9c4a-d6c5688b8c7c.png"
+      ],
+      "record": "handover25.prompt.json",
+      "recorded_output": "exec-77465ee1-2d99-41ae-9c4a-d6c5688b8c7c.png",
+      "name_matches": true
+    },
+    "hearing25.png": {
+      "sha256": "3dba520c5640488c3b2bcad94d8d40f71cc71615d0392b6f02dd1904bf85c400",
+      "originals": [
+        "exec-285790ae-112c-413d-897f-021de8e033da.png"
+      ],
+      "record": "hearing25.prompt.json",
+      "recorded_output": "exec-285790ae-112c-413d-897f-021de8e033da.png",
+      "name_matches": true
+    },
+    "hearing25speech.png": {
+      "sha256": "f0ce57bceed8ecb9fc18dcc55f58ddb6c5d473344a7fd2d843d5bb44452bcbc7",
+      "originals": [
+        "exec-cca34fcf-ff92-4436-b2a0-60dbae867945.png"
+      ],
+      "record": "hearing25speech.prompt.json",
+      "recorded_output": "exec-cca34fcf-ff92-4436-b2a0-60dbae867945.png",
+      "name_matches": true
+    },
+    "hengroom25.png": {
+      "sha256": "b9e1431e32da4b8e64952468c9e17af785d0d5cd02a9eaffb6d155d1c496f895",
+      "originals": [
+        "exec-3ceaec1a-6570-4d2b-8414-2129e68a5798.png"
+      ],
+      "record": "hengroom25.prompt.json",
+      "recorded_output": "exec-3ceaec1a-6570-4d2b-8414-2129e68a5798.png",
+      "name_matches": true
+    },
+    "homepass25.png": {
+      "sha256": "0559f8261bbf795ec46db8ebf9aef5e5daab4daa6da5b688346d70e405bb81d3",
+      "originals": [
+        "exec-6ebdf233-0e70-4632-924e-c403f48b56f2.png"
+      ],
+      "record": "homepass25.prompt.json",
+      "recorded_output": "exec-6ebdf233-0e70-4632-924e-c403f48b56f2.png",
+      "name_matches": true
+    },
+    "homepass25speech.png": {
+      "sha256": "3489f79994f6bcd665cbf3e8bf01941b8ab549f31ba79fe3e2fefe96243dfcbd",
+      "originals": [
+        "exec-91bb1325-bf02-4098-9fae-fdd0dcef3e6a.png"
+      ],
+      "record": "homepass25speech.prompt.json",
+      "recorded_output": "exec-91bb1325-bf02-4098-9fae-fdd0dcef3e6a.png",
+      "name_matches": true
+    },
+    "huaicoat25.png": {
+      "sha256": "3f518565b7aa374c4e9c2a850b64fc328113fd58561482e5f71e8f0603644a42",
+      "originals": [
+        "exec-90fa93cc-711f-403a-b220-e176e691eb69.png"
+      ],
+      "record": "huaicoat25.prompt.json",
+      "recorded_output": "exec-90fa93cc-711f-403a-b220-e176e691eb69.png",
+      "name_matches": true
+    },
+    "huaicoat25speech.png": {
+      "sha256": "e5d0b02ce1637cc0280a6573609137cbea6710952707f94624c28e634fcd2734",
+      "originals": [
+        "exec-b9d66fae-42c9-45a7-9d32-c29aff4aa9b0.png"
+      ],
+      "record": "huaicoat25speech.prompt.json",
+      "recorded_output": "exec-b9d66fae-42c9-45a7-9d32-c29aff4aa9b0.png",
+      "name_matches": true
+    },
+    "huainight25.png": {
+      "sha256": "f6fd28c84b50f6f5ddac27271cf821b7c96a512adf8bda188b3ea95a5eed3019",
+      "originals": [
+        "exec-4cde8a09-cf71-4dc2-b0ee-fa9c7e65d72a.png"
+      ],
+      "record": "huainight25.prompt.json",
+      "recorded_output": "exec-4cde8a09-cf71-4dc2-b0ee-fa9c7e65d72a.png",
+      "name_matches": true
+    },
+    "inkcatch25.png": {
+      "sha256": "8febaefa37ef2f85efbe67dfecba6f759f2dd17607eabeac48cc6da1b6f2291c",
+      "originals": [
+        "exec-51dadacd-a069-4641-87e5-3dd3c65521c5.png"
+      ],
+      "record": "inkcatch25.prompt.json",
+      "recorded_output": "exec-51dadacd-a069-4641-87e5-3dd3c65521c5.png",
+      "name_matches": true
+    },
+    "inkshop25.png": {
+      "sha256": "bf0f4818493fad52869badec69e1159e0ac15d4685302d5ccc286cc71d00f04a",
+      "originals": [
+        "exec-3dc96069-dbc0-4c28-88b8-a2cdc541e159.png"
+      ],
+      "record": "inkshop25.prompt.json",
+      "recorded_output": "exec-3dc96069-dbc0-4c28-88b8-a2cdc541e159.png",
+      "name_matches": true
+    },
+    "inncup25.png": {
+      "sha256": "97b4ba241566a70eef3ffc924b9d5e2846edaf60589e8d1b0124924cba16558d",
+      "originals": [
+        "exec-bfde4f5a-37c1-48a2-a3b1-db0412debe6d.png"
+      ],
+      "record": "inncup25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "innloose25.png": {
+      "sha256": "f4d8c9b748bb40da2067dc009ebb8d2ac6121205a6fd1bf556f0e6e948dac776",
+      "originals": [
+        "exec-70c01adb-fa8e-4a36-b695-57b14432d472.png"
+      ],
+      "record": "innloose25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "innreach25.png": {
+      "sha256": "72381e6c817cb0306fbb6f945d2c394ec58f5bba863aa3c6168443139d204cae",
+      "originals": [
+        "exec-db24ab5f-ff2f-45fc-84cf-3dc42b851b1f.png"
+      ],
+      "record": "innreach25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "intake25.png": {
+      "sha256": "edf500b62ad0fe4ddcbabe98e925bfdb92fa21681e91260ea92880d6e9738117",
+      "originals": [
+        "exec-838536ad-8a9a-4f96-b71b-5f0de044e68f.png"
+      ],
+      "record": "intake25.prompt.json",
+      "recorded_output": "exec-838536ad-8a9a-4f96-b71b-5f0de044e68f.png",
+      "name_matches": true
+    },
+    "intake25speech.png": {
+      "sha256": "accbe7d2e0cbc1e475fd3af545c25ba4adb3a7e5a22c2371b4f9d3d5db32f0e1",
+      "originals": [
+        "exec-0d8c8b24-a2a6-4db5-b7e8-9e9c4513b3a3.png"
+      ],
+      "record": "intake25speech.prompt.json",
+      "recorded_output": "exec-0d8c8b24-a2a6-4db5-b7e8-9e9c4513b3a3.png",
+      "name_matches": true
+    },
+    "jammed25.png": {
+      "sha256": "5ade63902248e1b92a7cf053ed294a21b08807476176cc7d4e8c556eb334e08f",
+      "originals": [
+        "exec-8c348ae0-937f-4fe6-bf00-80018cd68054.png"
+      ],
+      "record": "jammed25.prompt.json",
+      "recorded_output": "exec-8c348ae0-937f-4fe6-bf00-80018cd68054.png",
+      "name_matches": true
+    },
+    "jiangward25.png": {
+      "sha256": "16481f154eba795780fb9feb47e69d735f04517578cc13dfa58dc626bb2436f4",
+      "originals": [
+        "exec-6997290c-f906-4e07-bc69-db2f621693a4.png"
+      ],
+      "record": "jiangward25.prompt.json",
+      "recorded_output": "exec-6997290c-f906-4e07-bc69-db2f621693a4.png",
+      "name_matches": true
+    },
+    "jiangward25speech.png": {
+      "sha256": "e9d048a68a608e53891e9b3304a4ba7959206a1dcee4fc5b76d4fda0b05fe588",
+      "originals": [
+        "exec-218dd2cc-7bbe-4d86-8e9f-6aecaf1d1a87.png"
+      ],
+      "record": "jiangward25speech.prompt.json",
+      "recorded_output": "exec-218dd2cc-7bbe-4d86-8e9f-6aecaf1d1a87.png",
+      "name_matches": true
+    },
+    "keeper25.png": {
+      "sha256": "9153f6cb25c3e3a2c3ee093e1ecc034c15fad9ea416993bad169b7e88321da57",
+      "originals": [
+        "exec-ebbd399b-4d1d-443f-ad49-f6c074251883.png"
+      ],
+      "record": "keeper25.prompt.json",
+      "recorded_output": "exec-ebbd399b-4d1d-443f-ad49-f6c074251883.png",
+      "name_matches": true
+    },
+    "keeper25speech.png": {
+      "sha256": "d21378f9b6851641c36675b2663875a6ee400e4e187f50ab73bd2a61426b8e1a",
+      "originals": [
+        "exec-f2a9815d-5248-4f5f-9b4c-2e914436ba70.png"
+      ],
+      "record": "keeper25speech.prompt.json",
+      "recorded_output": "exec-f2a9815d-5248-4f5f-9b4c-2e914436ba70.png",
+      "name_matches": true
+    },
+    "lastballot25.png": {
+      "sha256": "6d3cbdb661fdd79da7f52b229e2474149868abfdbebd54be33aa057d0b4a3768",
+      "originals": [
+        "exec-3b665491-6ad3-40e0-8b65-bec8bb62950a.png"
+      ],
+      "record": "lastballot25.prompt.json",
+      "recorded_output": "exec-3b665491-6ad3-40e0-8b65-bec8bb62950a.png",
+      "name_matches": true
+    },
+    "life51photo25.png": {
+      "sha256": "eaaf3f38f41622f25366383d13bda83dba40512365b1827c0777030675bf19d1",
+      "originals": [
+        "exec-70673640-3fb5-4934-9096-3681c1b176cc.png"
+      ],
+      "record": "life51photo25.prompt.json",
+      "recorded_output": "exec-70673640-3fb5-4934-9096-3681c1b176cc.png",
+      "name_matches": true
+    },
+    "life52photo25.png": {
+      "sha256": "12244372e5f767b2f53a059f3fb368362b079b8540e5268be5edb503ee35e048",
+      "originals": [
+        "exec-845597a9-b1ef-4937-9c28-1687900ecbd1.png"
+      ],
+      "record": "life52photo25.prompt.json",
+      "recorded_output": "exec-845597a9-b1ef-4937-9c28-1687900ecbd1.png",
+      "name_matches": true
+    },
+    "life53photo25.png": {
+      "sha256": "f0c69d23c2205d75b41164d435f909d8cc710ad326d012699cbf338f35df6f32",
+      "originals": [
+        "exec-b53c3020-c705-4f9a-9bc4-6246b90f9e22.png"
+      ],
+      "record": "life53photo25.prompt.json",
+      "recorded_output": "exec-b53c3020-c705-4f9a-9bc4-6246b90f9e22.png",
+      "name_matches": true
+    },
+    "linerroom25.png": {
+      "sha256": "9d233b2a82c30b843f452c5a1f6bf93e3f91f26a115267c9bdc8f119a3d6abfb",
+      "originals": [
+        "exec-830549d5-78d2-4937-bc7b-b8dee94763ae.png"
+      ],
+      "record": "linerroom25.prompt.json",
+      "recorded_output": "exec-830549d5-78d2-4937-bc7b-b8dee94763ae.png",
+      "name_matches": true
+    },
+    "liners25.png": {
+      "sha256": "9553bf34db7ae5cd835bfa65ce233f0757849ba3c976666cc782fe71bc05bbd9",
+      "originals": [
+        "exec-25df8f1d-4669-49c5-9f27-0c1346c72736.png"
+      ],
+      "record": "liners25.prompt.json",
+      "recorded_output": "exec-25df8f1d-4669-49c5-9f27-0c1346c72736.png",
+      "name_matches": true
+    },
+    "liners25speech.png": {
+      "sha256": "50d79321c7ed90ff522dbc98fc48b1d19febbcc04676d7633f7f53f73a55c746",
+      "originals": [
+        "exec-1719e762-69f4-451f-be51-f7f563e6bf34.png"
+      ],
+      "record": "liners25speech.prompt.json",
+      "recorded_output": "exec-1719e762-69f4-451f-be51-f7f563e6bf34.png",
+      "name_matches": true
+    },
+    "loadbank25.png": {
+      "sha256": "6fed6b8d92d6b192d7276ff3921f698e305e19d1802aaf9c6b445f47d203f990",
+      "originals": [
+        "exec-ed80b879-8b0b-4c37-919e-949b1de61fd1.png"
+      ],
+      "record": "loadbank25.prompt.json",
+      "recorded_output": "exec-ed80b879-8b0b-4c37-919e-949b1de61fd1.png",
+      "name_matches": true
+    },
+    "lobbydawn25.png": {
+      "sha256": "c89a2da2e9f695f6cb5f0608bf46034ee0d125930414fdda73fdb6f9b7676061",
+      "originals": [
+        "exec-b8c01fc7-56b0-4b09-831b-ddd08c6733cd.png"
+      ],
+      "record": "lobbydawn25.prompt.json",
+      "recorded_output": "exec-b8c01fc7-56b0-4b09-831b-ddd08c6733cd.png",
+      "name_matches": true
+    },
+    "lockers25.png": {
+      "sha256": "69d792ecaed330dd6dd2fadcab975587fd5c57486f2d0b2cc828e108247aa148",
+      "originals": [
+        "exec-35004ad0-2950-47bc-b080-1209f68a4d4c.png"
+      ],
+      "record": "lockers25.prompt.json",
+      "recorded_output": "exec-35004ad0-2950-47bc-b080-1209f68a4d4c.png",
+      "name_matches": true
+    },
+    "mailcrew25.png": {
+      "sha256": "30fd52583b7ba4366b619744ef98a4d1297ebdf0fa759c5b83102547b5de931b",
+      "originals": [
+        "exec-362b8f0f-46d4-46f9-a73c-2aea2c0f62c2.png"
+      ],
+      "record": "mailcrew25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "mailcrew25speech.png": {
+      "sha256": "167173a578eee7a90ef8ed1911dcdbc927b30592da950c310060c4acd72fa033",
+      "originals": [
+        "exec-4fd8596c-6647-4453-adb3-97c4858b7e68.png"
+      ],
+      "record": "mailcrew25speech.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "medramp25.png": {
+      "sha256": "4f3e01d40bace938a575cbf418abc05123bfe5d0940500599adff23f31b54ede",
+      "originals": [
+        "exec-d89ca543-9e88-4cfd-9816-9d4532f3a8a4.png"
+      ],
+      "record": "medramp25.prompt.json",
+      "recorded_output": "exec-d89ca543-9e88-4cfd-9816-9d4532f3a8a4.png",
+      "name_matches": true
+    },
+    "memorial25.png": {
+      "sha256": "be0204e791637218e9d8c1734a7453a54692cb020e31e6168edf064085dc1a56",
+      "originals": [
+        "exec-cdc6c98d-a3c3-43ee-83bb-e928f76b7a7b.png"
+      ],
+      "record": "memorial25.prompt.json",
+      "recorded_output": "exec-cdc6c98d-a3c3-43ee-83bb-e928f76b7a7b.png",
+      "name_matches": true
+    },
+    "mendingbay25.png": {
+      "sha256": "f4b6621209ad140e76f81e82b23f9a8b7cf982a62f977aab7f4d1bbbbff1ae9e",
+      "originals": [
+        "exec-bfb70438-9397-46d6-9162-e93797ff9161.png"
+      ],
+      "record": "mendingbay25.prompt.json",
+      "recorded_output": "exec-bfb70438-9397-46d6-9162-e93797ff9161.png",
+      "name_matches": true
+    },
+    "mendtray25.png": {
+      "sha256": "83c6a06fc343dd8a56c5bcc4b84d842ed880d7b9747ce69924ffc7b7dae55fa9",
+      "originals": [
+        "exec-12d1c8de-d46d-4475-bad1-4be6fee961f8.png"
+      ],
+      "record": "mendtray25.prompt.json",
+      "recorded_output": "exec-12d1c8de-d46d-4475-bad1-4be6fee961f8.png",
+      "name_matches": true
+    },
+    "morninghall25.png": {
+      "sha256": "2fbf0c1f19dd1bfaec57fb298c51b8df735ea72c5b6e81d02712727e5484c7c2",
+      "originals": [
+        "exec-2a59e466-2876-41ff-b03a-db38e16752d1.png"
+      ],
+      "record": "morninghall25.prompt.json",
+      "recorded_output": "exec-2a59e466-2876-41ff-b03a-db38e16752d1.png",
+      "name_matches": true
+    },
+    "morninghall25speech.png": {
+      "sha256": "1ab0a7b83812e0dc6d3c18d1b320562f6cdd3ba8c3cbefc5cd2f15409843b190",
+      "originals": [
+        "exec-1da0f41d-9621-4d28-9ac8-fa994e7f280e.png"
+      ],
+      "record": "morninghall25speech.prompt.json",
+      "recorded_output": "exec-1da0f41d-9621-4d28-9ac8-fa994e7f280e.png",
+      "name_matches": true
+    },
+    "movefile25.png": {
+      "sha256": "977c53e5059870ee154e8323bb04b47dcf04327f47b1539800599ded98f40427",
+      "originals": [
+        "exec-bca6ac11-a285-4993-8564-60f7bc96d8d7.png"
+      ],
+      "record": "movefile25.prompt.json",
+      "recorded_output": "exec-bca6ac11-a285-4993-8564-60f7bc96d8d7.png",
+      "name_matches": true
+    },
+    "muster25.png": {
+      "sha256": "d27a4d916ac81f772030f7324dddc2c4ef22c2c7ebc617bf9ca2722c70214e3a",
+      "originals": [
+        "exec-a08605c9-68af-4c0d-8802-1a6fda48b209.png"
+      ],
+      "record": "muster25.prompt.json",
+      "recorded_output": "exec-a08605c9-68af-4c0d-8802-1a6fda48b209.png",
+      "name_matches": true
+    },
+    "muster25speech.png": {
+      "sha256": "dab9c8c58a687edd7ee853b53da7a6b5e63c946993750a18688514faab6ef165",
+      "originals": [
+        "exec-1a4d623d-cf5b-4193-bb65-d290a8c44b48.png"
+      ],
+      "record": "muster25speech.prompt.json",
+      "recorded_output": "exec-1a4d623d-cf5b-4193-bb65-d290a8c44b48.png",
+      "name_matches": true
+    },
+    "namecuff25.png": {
+      "sha256": "b7a07e12bdfa2549cf3a685b4285b2d56c8ce22ec481c0d8e43e7552dfa62fb0",
+      "originals": [
+        "exec-0414d657-32df-494b-b864-54436f9fe964.png"
+      ],
+      "record": "namecuff25.prompt.json",
+      "recorded_output": "exec-0414d657-32df-494b-b864-54436f9fe964.png",
+      "name_matches": true
+    },
+    "navbridge25.png": {
+      "sha256": "8ef093a7501b3549a0f398cfad168e0944762d340d3715026d9855f57662224e",
+      "originals": [
+        "exec-d57fcb0d-6229-45c4-823d-f93a3196b3b5.png"
+      ],
+      "record": null,
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "nearread25.png": {
+      "sha256": "373fc44ba1fada906a8c4671041d5a307a95ec15eb61264bd919681949d54f0f",
+      "originals": [
+        "exec-6e314b92-f420-42b7-97aa-ac362379f70d.png"
+      ],
+      "record": "nearread25.prompt.json",
+      "recorded_output": "exec-6e314b92-f420-42b7-97aa-ac362379f70d.png",
+      "name_matches": true
+    },
+    "neighbors25.png": {
+      "sha256": "941369663a0d23bf3e871500674a6c2eaa807db180ea36d6d6a86f21c1000e08",
+      "originals": [
+        "exec-d6039d56-274b-4a48-9904-645a784ca571.png"
+      ],
+      "record": "neighbors25.prompt.json",
+      "recorded_output": "exec-d6039d56-274b-4a48-9904-645a784ca571.png",
+      "name_matches": true
+    },
+    "neighbors25speech.png": {
+      "sha256": "e57cdce17b7eb270c77ce7ef93e9d763ff87f4c079b742ebace7ba5d0d4d7835",
+      "originals": [
+        "exec-7d0aa356-51e9-473e-beba-a53b2caabe59.png"
+      ],
+      "record": "neighbors25speech.prompt.json",
+      "recorded_output": "exec-7d0aa356-51e9-473e-beba-a53b2caabe59.png",
+      "name_matches": true
+    },
+    "nightbooth25.png": {
+      "sha256": "aaa196f69d98f594d22a15d8e4d4afacb535c160e2857d53df22e26ee9847f83",
+      "originals": [
+        "exec-f960f11a-eb75-43cb-a9a7-1ddf5bea2c5b.png"
+      ],
+      "record": "nightbooth25.prompt.json",
+      "recorded_output": "exec-f960f11a-eb75-43cb-a9a7-1ddf5bea2c5b.png",
+      "name_matches": true
+    },
+    "nightclass25.png": {
+      "sha256": "eec3a4ff5cfd6e3616d121d932dbbcd9c807fb60b82a8c662030f73effbf0c98",
+      "originals": [
+        "exec-b9d0baca-3911-4331-92e5-ea05cb6ef2d5.png"
+      ],
+      "record": "nightclass25.prompt.json",
+      "recorded_output": "exec-b9d0baca-3911-4331-92e5-ea05cb6ef2d5.png",
+      "name_matches": true
+    },
+    "nightclass25speech.png": {
+      "sha256": "fc7a751a5fe356086acff0cc73f124097ca053efdba4dd2369e5642ff524c985",
+      "originals": [
+        "exec-635cd3d6-8425-4dc9-bc6a-8c23d5d6d627.png"
+      ],
+      "record": "nightclass25speech.prompt.json",
+      "recorded_output": "exec-635cd3d6-8425-4dc9-bc6a-8c23d5d6d627.png",
+      "name_matches": true
+    },
+    "nightcrew25.png": {
+      "sha256": "765d549c833090eaff786316703b8400f10d83822a02bebafd914bf78900ade2",
+      "originals": [
+        "exec-dcb8599e-e52d-416c-8db2-1b1be3a08445.png"
+      ],
+      "record": "nightcrew25.prompt.json",
+      "recorded_output": "exec-dcb8599e-e52d-416c-8db2-1b1be3a08445.png",
+      "name_matches": true
+    },
+    "nightcrew25speech.png": {
+      "sha256": "b2731022eebbfece087a24a0d0984c4a10548a0e3f9f33d608760c9d93f332ca",
+      "originals": [
+        "exec-cc56dc54-3b79-4564-89f5-a9eed913d9ee.png"
+      ],
+      "record": "nightcrew25speech.prompt.json",
+      "recorded_output": "exec-cc56dc54-3b79-4564-89f5-a9eed913d9ee.png",
+      "name_matches": true
+    },
+    "nightdrug25.png": {
+      "sha256": "ca92c4defb0c7b164c9fab26a9f97bf908495c4e09f065e879486f841fd9a3e8",
+      "originals": [
+        "exec-9d272afc-a550-4d26-91c6-5b866da2079f.png"
+      ],
+      "record": "nightdrug25.prompt.json",
+      "recorded_output": "exec-9d272afc-a550-4d26-91c6-5b866da2079f.png",
+      "name_matches": true
+    },
+    "nightroll25.png": {
+      "sha256": "9655e67e54f85e0b3d10d7ef863aba0e004ab5941997ed6f7d82adca4a50b62c",
+      "originals": [
+        "exec-5cc4a207-7816-487d-92e1-5b8e84c981e7.png"
+      ],
+      "record": "nightroll25.prompt.json",
+      "recorded_output": "exec-5cc4a207-7816-487d-92e1-5b8e84c981e7.png",
+      "name_matches": true
+    },
+    "nightseal25.png": {
+      "sha256": "9a143ddfbe48427b4bb5dd141388c840b468fb181d12dcd6ae1819c08c14fce0",
+      "originals": [
+        "exec-59d64a60-cb46-4255-8684-255f7f9c3395.png"
+      ],
+      "record": "nightseal25.prompt.json",
+      "recorded_output": "exec-59d64a60-cb46-4255-8684-255f7f9c3395.png",
+      "name_matches": true
+    },
+    "nightticket25.png": {
+      "sha256": "9101d161f26cce7a4d66d1762761112787ea9899f7dc3e300e966a5cd2b7a7f2",
+      "originals": [
+        "exec-3f075a19-ef5a-411b-8678-e2a2c0dbb45a.png"
+      ],
+      "record": "nightticket25.prompt.json",
+      "recorded_output": "exec-3f075a19-ef5a-411b-8678-e2a2c0dbb45a.png",
+      "name_matches": true
+    },
+    "nightvote25.png": {
+      "sha256": "4c0335f3394af82ee7f0f6a4fa5bdee8f93068a9eb86b8d4bbb8346f827ee8c6",
+      "originals": [
+        "exec-889b37a3-9b3c-483b-8f0e-9d08bbe94bb5.png"
+      ],
+      "record": "nightvote25.prompt.json",
+      "recorded_output": "exec-889b37a3-9b3c-483b-8f0e-9d08bbe94bb5.png",
+      "name_matches": true
+    },
+    "noodles25.png": {
+      "sha256": "c703cf1a0c0da001bf973c88b7ef571016ecfcf7f9da31f3419f4e171b1bf6fa",
+      "originals": [
+        "exec-a14a7431-2d5b-4fac-a7c1-3dee85f7f784.png"
+      ],
+      "record": "noodles25.prompt.json",
+      "recorded_output": "exec-a14a7431-2d5b-4fac-a7c1-3dee85f7f784.png",
+      "name_matches": true
+    },
+    "noodles25speech.png": {
+      "sha256": "1c5e8e6a69435f5d21d8cd0a4b63f27a3ada418d23431af978b683299bd474f6",
+      "originals": [
+        "exec-a05f565f-517c-458c-9af5-72b2b6e2aae1.png"
+      ],
+      "record": "noodles25speech.prompt.json",
+      "recorded_output": "exec-a05f565f-517c-458c-9af5-72b2b6e2aae1.png",
+      "name_matches": true
+    },
+    "northbank25.png": {
+      "sha256": "bc81b2f09f834bfc98603675d672d4f4176c62fd7bcfe8c06246a76ba67a65a1",
+      "originals": [
+        "exec-9d04b073-c91d-4005-8bac-d73ad471f90c.png"
+      ],
+      "record": "northbank25.prompt.json",
+      "recorded_output": "exec-9d04b073-c91d-4005-8bac-d73ad471f90c.png",
+      "name_matches": true
+    },
+    "northbank25speech.png": {
+      "sha256": "9de0e98bac8cc6ca682d0674f6f4f329e73caaa0c7442c73d00e98e99b2ae990",
+      "originals": [
+        "exec-0f1bae52-ad00-4b11-adb1-506cf53132eb.png"
+      ],
+      "record": "northbank25speech.prompt.json",
+      "recorded_output": "exec-0f1bae52-ad00-4b11-adb1-506cf53132eb.png",
+      "name_matches": true
+    },
+    "northcoach25.png": {
+      "sha256": "b15c230600a4f665417ac321577c9b394c97d2865c74d112406fd67ce78d2d76",
+      "originals": [
+        "exec-7a2687e6-231f-40cd-aeb4-c91be1975e59.png"
+      ],
+      "record": "northcoach25.prompt.json",
+      "recorded_output": "exec-7a2687e6-231f-40cd-aeb4-c91be1975e59.png",
+      "name_matches": true
+    },
+    "northdepot25.png": {
+      "sha256": "d1ebb4ebdfaa4c24d45da6a265f0f45d8bf3cb93fa0a3b34b88cd78942f07812",
+      "originals": [
+        "exec-5d17af03-646c-4fda-aed8-2dfb89b3d8e1.png"
+      ],
+      "record": "northdepot25.prompt.json",
+      "recorded_output": "exec-5d17af03-646c-4fda-aed8-2dfb89b3d8e1.png",
+      "name_matches": true
+    },
+    "northforum25.png": {
+      "sha256": "1b0bcd644da5bba170d83cfb089ab4a2bc357ac424fbee9ea379055638603b2b",
+      "originals": [
+        "exec-b3644367-54b6-4a36-b7f9-002605d9b2a7.png"
+      ],
+      "record": "northforum25.prompt.json",
+      "recorded_output": "exec-b3644367-54b6-4a36-b7f9-002605d9b2a7.png",
+      "name_matches": true
+    },
+    "northroad25.png": {
+      "sha256": "6fb632ba9902a5ae61f2bf4d3be4b6027082b3ce82afc8f3c592813950d1fcef",
+      "originals": [
+        "exec-dc0cdbae-283e-44a7-a173-1e0eecb64406.png"
+      ],
+      "record": "northroad25.prompt.json",
+      "recorded_output": "exec-dc0cdbae-283e-44a7-a173-1e0eecb64406.png",
+      "name_matches": true
+    },
+    "oldanswer25.png": {
+      "sha256": "f87a6cb34e105e28d518eab5f7015964dc9b2a2f6401fec56f16f80c2b11f06e",
+      "originals": [
+        "exec-131ee6de-83be-4747-b326-bcd80181a7b1.png"
+      ],
+      "record": "oldanswer25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "oldanswer25speech.png": {
+      "sha256": "8e9d92e0ae5104de921fdb94902efc980cbce6d40890ef44b0d0f917fa075443",
+      "originals": [
+        "exec-8f08928f-a2b1-4048-8ca4-4085ae2375de.png"
+      ],
+      "record": "oldanswer25speech.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "oldreader25.png": {
+      "sha256": "00d7c2c6f64a498b4e112de33ea6dd7efd0d444b4678d0a1eeaeedb308d9f11c",
+      "originals": [
+        "exec-61e0a189-cd4a-48e8-9ca9-b15422997501.png"
+      ],
+      "record": "oldreader25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "oldsun25.png": {
+      "sha256": "f2a14a5d907446d0c03886f993e1dc0e0c382566e4c94fb0500a3fd72d0e0e21",
+      "originals": [
+        "exec-893332e2-d064-49e9-b9ad-5c2d8c570b2d.png"
+      ],
+      "record": "oldsun25.prompt.json",
+      "recorded_output": "exec-893332e2-d064-49e9-b9ad-5c2d8c570b2d.png",
+      "name_matches": true
+    },
+    "oldsunspeech25.png": {
+      "sha256": "b2d42a12d41f0eca45e8328a666005b6593caa85fc3ea47020fcc5a80f33347c",
+      "originals": [
+        "exec-44ad562a-1cab-4f1c-9de2-7b077dcb3c38.png"
+      ],
+      "record": "oldsunspeech25.prompt.json",
+      "recorded_output": "exec-44ad562a-1cab-4f1c-9de2-7b077dcb3c38.png",
+      "name_matches": true
+    },
+    "oldtenants25.png": {
+      "sha256": "1bc9cbf3f3f2332e382a131cd0e87322a76fad2e495b0f32b02cbf12e3ca86dc",
+      "originals": [
+        "exec-c110a79c-0e8b-4d59-b440-04b9751b41b0.png"
+      ],
+      "record": "oldtenants25.prompt.json",
+      "recorded_output": "exec-c110a79c-0e8b-4d59-b440-04b9751b41b0.png",
+      "name_matches": true
+    },
+    "oldtenants25speech.png": {
+      "sha256": "ac7a7965fb0e3a362561bd61519386c438c099a5322202c02cd690df8b990528",
+      "originals": [
+        "exec-cda7ab2f-ea43-4816-949d-97d097545c46.png"
+      ],
+      "record": "oldtenants25speech.prompt.json",
+      "recorded_output": "exec-cda7ab2f-ea43-4816-949d-97d097545c46.png",
+      "name_matches": true
+    },
+    "orbitalcrew25.png": {
+      "sha256": "8358ba7fd23140671211a9995528392c776d85da285aa565d32884577065323f",
+      "originals": [
+        "exec-65bfc0b2-6a44-4ea4-b9ef-54e3eaa621d1.png"
+      ],
+      "record": "orbitalcrew25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "orbitalcrew25speech.png": {
+      "sha256": "a06fd1245a897106ba93723b5b3055f74674a24ef596bc77a913190fb2908a69",
+      "originals": [
+        "exec-c8ae21db-72a3-45ff-8f55-8f1d5572e32a.png"
+      ],
+      "record": "orbitalcrew25speech.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "orbitsiders25.png": {
+      "sha256": "46392dbfce402147fa1b6fc3f7405a4119513528c425a522cab4cd3b320342e8",
+      "originals": [
+        "exec-77f98dee-f627-42b6-bd01-08eed2b6ab20.png"
+      ],
+      "record": "orbitsiders25.prompt.json",
+      "recorded_output": "exec-77f98dee-f627-42b6-bd01-08eed2b6ab20.png",
+      "name_matches": true
+    },
+    "orbitsiders25speech.png": {
+      "sha256": "2f8ca68f172497aa3fb50786bc7acca5cbe058a080551727558762d5c95149c4",
+      "originals": [
+        "exec-e28ce9d5-7eda-47dd-81f4-27afe5e085a4.png"
+      ],
+      "record": "orbitsiders25speech.prompt.json",
+      "recorded_output": "exec-e28ce9d5-7eda-47dd-81f4-27afe5e085a4.png",
+      "name_matches": true
+    },
+    "ownword25.png": {
+      "sha256": "9fed4c0cae816380b8564ba6562f3ec1afcb3ed24f96ca55a74822415c6fa2cf",
+      "originals": [
+        "exec-5172106d-a07e-43c4-9f4a-3482ee2a7b5e.png"
+      ],
+      "record": "ownword25.prompt.json",
+      "recorded_output": "exec-5172106d-a07e-43c4-9f4a-3482ee2a7b5e.png",
+      "name_matches": true
+    },
+    "palminn25.png": {
+      "sha256": "77f3b3cb0dca207422592023bbaf8aa2faf3b0ce98b7d186e87d674511829bfc",
+      "originals": [
+        "exec-77ca0c0c-3a2c-49ea-b83e-a8faa2ccc1f0.png"
+      ],
+      "record": "palminn25.prompt.json",
+      "recorded_output": "exec-77ca0c0c-3a2c-49ea-b83e-a8faa2ccc1f0.png",
+      "name_matches": true
+    },
+    "passage25.png": {
+      "sha256": "deede604ae3195dbab4d47a3ab2cc6e8067bb0e5eeb22d02564ffc0044769a2f",
+      "originals": [
+        "exec-f8335154-ff01-4af3-a5d1-fcaee572cd5c.png"
+      ],
+      "record": "passage25.prompt.json",
+      "recorded_output": "exec-f8335154-ff01-4af3-a5d1-fcaee572cd5c.png",
+      "name_matches": true
+    },
+    "pierstub25.png": {
+      "sha256": "2c8f5fffc9941044c16cd4a72df700e8d43ab6208ab91896ea889e634ac9a6da",
+      "originals": [
+        "exec-77a95091-630b-4caa-acc0-d893a0f686f5.png"
+      ],
+      "record": "pierstub25.prompt.json",
+      "recorded_output": "exec-77a95091-630b-4caa-acc0-d893a0f686f5.png",
+      "name_matches": true
+    },
+    "polarward25.png": {
+      "sha256": "db1bcce371375f626bfba770d4218b9126f2d2054335dfb16b1f95be813996d9",
+      "originals": [
+        "exec-2db92fb0-926e-42e9-88d4-68bb6715fc6c.png"
+      ],
+      "record": null,
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "policebay25.png": {
+      "sha256": "1fe0e82dd65a8167d8c19ce0df28abc25f8aaef556d8eaba849b6d49181143cc",
+      "originals": [
+        "exec-d1afdaa4-d04f-40a5-bae3-90a1d74d2775.png"
+      ],
+      "record": "policebay25.prompt.json",
+      "recorded_output": "exec-d1afdaa4-d04f-40a5-bae3-90a1d74d2775.png",
+      "name_matches": true
+    },
+    "portaccess25.png": {
+      "sha256": "e77266e320454f6b21a2fa99f8a61ef9208cdd0e5cf4ab6f9814c47026a30de0",
+      "originals": [
+        "exec-6db7c0df-306d-4789-83a7-362f3b73ce30.png"
+      ],
+      "record": "portaccess25.prompt.json",
+      "recorded_output": "exec-6db7c0df-306d-4789-83a7-362f3b73ce30.png",
+      "name_matches": true
+    },
+    "portask25.png": {
+      "sha256": "0b95af21b87c91a6f3f1c57304757d1af8eda9f7cf9e83895a4d8dc518cf4bbb",
+      "originals": [
+        "exec-66de61f6-decd-4d55-a872-965c8b9416f5.png"
+      ],
+      "record": "portask25.prompt.json",
+      "recorded_output": "exec-66de61f6-decd-4d55-a872-965c8b9416f5.png",
+      "name_matches": true
+    },
+    "portask25speech.png": {
+      "sha256": "fe5d72daef1b085cba63f529b1666d08eacaf3b96f354f5847372d44962929cd",
+      "originals": [
+        "exec-7ea9ca7e-87a3-434b-a5fa-862210d30a7e.png"
+      ],
+      "record": "portask25speech.prompt.json",
+      "recorded_output": "exec-7ea9ca7e-87a3-434b-a5fa-862210d30a7e.png",
+      "name_matches": true
+    },
+    "portatlas25.png": {
+      "sha256": "32904ac96240f737156e633539b8c79b3499c694ecb4f4b5c846190dfc694253",
+      "originals": [
+        "exec-1d70e0b3-4a63-423c-a823-fce16b6d9803.png"
+      ],
+      "record": "portatlas25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "portbinding25.png": {
+      "sha256": "d0948174455953c5b93a7ed2cca13a7d0bc65f428fbf51370a65aeae51fa88fe",
+      "originals": [
+        "exec-732ad4b0-7870-4287-a7cb-d292dff50168.png"
+      ],
+      "record": "portbinding25.prompt.json",
+      "recorded_output": "exec-732ad4b0-7870-4287-a7cb-d292dff50168.png",
+      "name_matches": true
+    },
+    "portbirth25.png": {
+      "sha256": "142ca4f4f944973528d3f1179a5f326d70dd0cacb9b065947a4e0ffc64ef479d",
+      "originals": [
+        "exec-4b5b83e9-c77b-4fe4-8a3e-4a84a1d21d78.png"
+      ],
+      "record": "portbirth25.prompt.json",
+      "recorded_output": "exec-4b5b83e9-c77b-4fe4-8a3e-4a84a1d21d78.png",
+      "name_matches": true
+    },
+    "portbook25.png": {
+      "sha256": "4999b9f25d896d29d39852c28c1a852488fe33bd42a4803605a0143a64bce278",
+      "originals": [
+        "exec-81b267bf-0765-4a13-b9e6-197f69867c53.png"
+      ],
+      "record": "portbook25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "portcare25.png": {
+      "sha256": "f2fdac4566d8163a7cab48f3f7c17c0e17e415fb99edfb80c2db13cc4fb59081",
+      "originals": [
+        "exec-b4cad16b-1772-45b7-a987-c7fe2df1daf4.png"
+      ],
+      "record": "portcare25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "portclinic25.png": {
+      "sha256": "72c23c1ef10e87d1930472d0300be94da3d6d93fb27e54712153df48e88281fd",
+      "originals": [
+        "exec-84f86531-4dac-4623-8656-5df151486f85.png"
+      ],
+      "record": "portclinic25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "portconsent25.png": {
+      "sha256": "698e4fe6b07296c6fd503287ad6816a9daf1c24d514298e2ccf1892b25b54141",
+      "originals": [
+        "exec-2ee45845-c09b-40bf-b070-91d8eef2a7fc.png"
+      ],
+      "record": "portconsent25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "portdelivery25.png": {
+      "sha256": "576fe10dd1d0054acc1e14bca3e72fc5d2aa33eeb560d64327773808a75df60b",
+      "originals": [
+        "exec-d438c9ac-9534-4fba-a93b-25f42a9daf2f.png"
+      ],
+      "record": "portdelivery25.prompt.json",
+      "recorded_output": "exec-d438c9ac-9534-4fba-a93b-25f42a9daf2f.png",
+      "name_matches": true
+    },
+    "porteyepiece25.png": {
+      "sha256": "6b971367dd8ce3e41907de0b55ab11eb3451b11656f67979291733437515acdd",
+      "originals": [
+        "exec-5929a7aa-9756-4bf2-bcbe-bd1916038df4.png"
+      ],
+      "record": "porteyepiece25.prompt.json",
+      "recorded_output": "exec-5929a7aa-9756-4bf2-bcbe-bd1916038df4.png",
+      "name_matches": true
+    },
+    "portfront25.png": {
+      "sha256": "bd8f446acb26a4210904e0eb9774e50d9a9139ddb8009328d64f3d1da07dc86d",
+      "originals": [
+        "exec-0836bb5d-817a-4a7c-bec1-b85c6b312400.png"
+      ],
+      "record": "portfront25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "portfull25.png": {
+      "sha256": "64df98af383d3deb123e78969196f78cdbc56ad11feb2d6cffa924bdf4fecf2a",
+      "originals": [
+        "exec-f93d7196-071f-4605-b9da-1963e82e5a81.png"
+      ],
+      "record": "portfull25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "portgarden25.png": {
+      "sha256": "813da6bc80cde4717ad21125c057e93c37b4e453afc7043adc453627b94e40f3",
+      "originals": [
+        "exec-2aa5309d-4af3-4072-9e34-5574a46525ca.png"
+      ],
+      "record": "portgarden25.prompt.json",
+      "recorded_output": "exec-2aa5309d-4af3-4072-9e34-5574a46525ca.png",
+      "name_matches": true
+    },
+    "portglass25.png": {
+      "sha256": "cf6c94a491ad5b6e77e031000e8778b6dcb9a1b7326fc28c54e556acb8b26671",
+      "originals": [
+        "exec-07ae8ea6-47b1-4d27-8e01-797871ed64e8.png"
+      ],
+      "record": "portglass25.prompt.json",
+      "recorded_output": "exec-07ae8ea6-47b1-4d27-8e01-797871ed64e8.png",
+      "name_matches": true
+    },
+    "porthaven25.png": {
+      "sha256": "0e5255d752c66fee83cc9af85440da5aefe9482946921a7a42cb15a21ca5fa81",
+      "originals": [
+        "exec-9c3cdee2-9e57-4f50-bb80-f4aaf940bf78.png"
+      ],
+      "record": "porthaven25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "porthearing25.png": {
+      "sha256": "83a07e33e42070ddec5e1c15869d5ebd733dd04be0e37baa994fd69972764c04",
+      "originals": [
+        "exec-35453748-7ffb-40da-8ffc-8ca500ee5f0e.png"
+      ],
+      "record": "porthearing25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "porthome25.png": {
+      "sha256": "8282f4ba25857174489241504563e81344f73fdc4a4198cf548a393cfe4e52ce",
+      "originals": [
+        "exec-7d667cae-b3b5-4706-8925-a16650559cce.png"
+      ],
+      "record": "porthome25.prompt.json",
+      "recorded_output": "exec-7d667cae-b3b5-4706-8925-a16650559cce.png",
+      "name_matches": true
+    },
+    "porthome25speech.png": {
+      "sha256": "44e52a2cfa514b5daa169b8783d171270bbdcc2dffa2c9e570523894a761db8a",
+      "originals": [
+        "exec-a509ef80-a206-4c2f-b483-112e9089970c.png"
+      ],
+      "record": "porthome25speech.prompt.json",
+      "recorded_output": "exec-a509ef80-a206-4c2f-b483-112e9089970c.png",
+      "name_matches": true
+    },
+    "portindex25.png": {
+      "sha256": "29258603067e4d687d62e3d8fb29de909a428544bc05d6c66e7276de85d11994",
+      "originals": [
+        "exec-593c6300-0c17-4250-ba63-4ee3f23e1eb6.png"
+      ],
+      "record": "portindex25.prompt.json",
+      "recorded_output": "exec-593c6300-0c17-4250-ba63-4ee3f23e1eb6.png",
+      "name_matches": true
+    },
+    "portinn25.png": {
+      "sha256": "cef430e715e69ed2be3da7f0fcc24fb77d4e979feb21af2c72de8edb44d4f88f",
+      "originals": [
+        "exec-357958f3-9825-492c-87bb-76f2d324e25e.png"
+      ],
+      "record": "portinn25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "portinterview25.png": {
+      "sha256": "a173502121f074932f69c4aa0896857f2f54d220a7c793ba8d959218f5ae8824",
+      "originals": [
+        "exec-1b3fba57-8a0a-434e-9174-f37b81cc59e8.png"
+      ],
+      "record": "portinterview25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "portjudges25.png": {
+      "sha256": "240ab478754a44163e543109379bca71642b434e47f6b85a4ba33dca2b58c33c",
+      "originals": [
+        "exec-68d0209f-98f0-4871-8ad0-2c67d15efc83.png"
+      ],
+      "record": "portjudges25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "portjudges25speech.png": {
+      "sha256": "f0297ff6de4e4a420fe96538551d9db89b23526b3e1f170068e91cb19cfd88a5",
+      "originals": [
+        "exec-07732b79-02fa-4006-8d8a-74421bb05fd5.png"
+      ],
+      "record": "portjudges25speech.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "portlanes25.png": {
+      "sha256": "e80370b197ed0c3f550db689bbc2471c17b6041e20ffc6133f6a420d71c9ec49",
+      "originals": [
+        "exec-c1b2b84e-c0ec-45ea-84b7-a284a5fd7844.png"
+      ],
+      "record": "portlanes25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "portlast25.png": {
+      "sha256": "0f9121f75da21a350a96f1bb4b97f6523f299aa7767396410faaf70f9d521f2f",
+      "originals": [
+        "exec-7389bf6d-06a5-4acd-a0b5-cf5f2f78cb58.png"
+      ],
+      "record": "portlast25.prompt.json",
+      "recorded_output": "exec-7389bf6d-06a5-4acd-a0b5-cf5f2f78cb58.png",
+      "name_matches": true
+    },
+    "portlast25speech.png": {
+      "sha256": "0961fe82c0b622b70d429b3301f0c3d025c77131eb5746cce5cbcf9b6d669ed1",
+      "originals": [
+        "exec-e8191d31-64ff-4be9-9067-a7c6062f7f3a.png"
+      ],
+      "record": "portlast25speech.prompt.json",
+      "recorded_output": "exec-e8191d31-64ff-4be9-9067-a7c6062f7f3a.png",
+      "name_matches": true
+    },
+    "portledger25.png": {
+      "sha256": "ca9edd9d8826d9b6799585376413a3c540b786df6dfcb023f5ef73d238a2e4c9",
+      "originals": [
+        "exec-1fbbbb91-97c6-43f2-86cb-a31ba8d879d5.png"
+      ],
+      "record": "portledger25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "portmail25.png": {
+      "sha256": "dad86f8f41bcdfb62b2ac85ca4bb7a2d2fb2b297b296101c3224b3e799a53f49",
+      "originals": [
+        "exec-c14d7be5-3d24-4066-a56c-f65d2fe9ea21.png"
+      ],
+      "record": "portmail25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "portmould25.png": {
+      "sha256": "71f3d48a6382445c4f993fee0b9ee9c2983975f1d6c1f35c4fb233436c402cd7",
+      "originals": [
+        "exec-d745f981-eea7-45db-822d-c3ac4e0663f3.png"
+      ],
+      "record": "portmould25.prompt.json",
+      "recorded_output": "exec-d745f981-eea7-45db-822d-c3ac4e0663f3.png",
+      "name_matches": true
+    },
+    "portpastry25.png": {
+      "sha256": "9f979e78d377eac904925b0d2225e9609ae0dd4b484d3a59d94d3478098825e1",
+      "originals": [
+        "exec-708a17f9-3841-4bac-96ae-085d0ae77541.png"
+      ],
+      "record": "portpastry25.prompt.json",
+      "recorded_output": "exec-708a17f9-3841-4bac-96ae-085d0ae77541.png",
+      "name_matches": true
+    },
+    "portpastry25speech.png": {
+      "sha256": "dea61bd08995fad9a814f7420a4360618a5835614dad2282a06ed94ae078ea12",
+      "originals": [
+        "exec-e6d9b338-db43-4fa8-bedc-c6b10e78ae48.png"
+      ],
+      "record": "portpastry25speech.prompt.json",
+      "recorded_output": "exec-e6d9b338-db43-4fa8-bedc-c6b10e78ae48.png",
+      "name_matches": true
+    },
+    "portpetition25.png": {
+      "sha256": "51ea0378fc692ec47f346eca85f14b07514342275a762d312b012b5e03d62be2",
+      "originals": [
+        "exec-6cd922b8-4c7f-4abf-97f1-ece1b38ffb3e.png"
+      ],
+      "record": "portpetition25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "portrelay25.png": {
+      "sha256": "7399fae7b8a67c695e7178d630cd1f8e84b662aed17c81156e35aa4739f937c0",
+      "originals": [
+        "exec-f4a4c58a-8d4a-4c2a-b9bb-1a141e2cef93.png"
+      ],
+      "record": "portrelay25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "portrelease25.png": {
+      "sha256": "1728b41e38512928f028abf10ae84d083f2b167972ca478bff09784765435aa9",
+      "originals": [
+        "exec-f3dd42b5-c0d0-4b58-9960-89eb7b853b88.png"
+      ],
+      "record": "portrelease25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "portscope25.png": {
+      "sha256": "9ae0aa8571269669e4f62bf0979a88aac8d061db582c2057c0cb435714139ec5",
+      "originals": [
+        "exec-28bf8a13-aefc-439d-9366-f7e55c43d282.png"
+      ],
+      "record": "portscope25.prompt.json",
+      "recorded_output": "exec-28bf8a13-aefc-439d-9366-f7e55c43d282.png",
+      "name_matches": true
+    },
+    "portseals25.png": {
+      "sha256": "81d01801d663bc7f1a76679f4ca7a962ae40bc18d24e51e4354a674f15d1b9e8",
+      "originals": [
+        "exec-5cc12161-644c-475c-b5e3-cfddf289e365.png"
+      ],
+      "record": "portseals25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "portsignal25.png": {
+      "sha256": "ed1edd8726f4d8ece8f56ce7497f8b026a3c278358b77062497b846f4e75e5e8",
+      "originals": [
+        "exec-35b52604-fe1f-4862-a658-9db6f3f3eda2.png"
+      ],
+      "record": "portsignal25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "portthermal25.png": {
+      "sha256": "e17b7def0970e570d23ef1dc09cfc98a1562648e6aa170f090e58dfe779d2fe4",
+      "originals": [
+        "exec-1a9ed9f2-4872-4626-adc5-468f39c6b41e.png"
+      ],
+      "record": "portthermal25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "portward25.png": {
+      "sha256": "c274119bd3cbd1ee85a2032598c4a34a4a67f2fa25ebd0b14cfbdb43088c8793",
+      "originals": [
+        "exec-8cf4632c-3406-4204-b8b7-ac4e8a684766.png"
+      ],
+      "record": "portward25.prompt.json",
+      "recorded_output": "exec-8cf4632c-3406-4204-b8b7-ac4e8a684766.png",
+      "name_matches": true
+    },
+    "portward25speech.png": {
+      "sha256": "a49fb7e0a461e7c189c6ee4558adde51d4e8e41c91e552121391a082607832a0",
+      "originals": [
+        "exec-e255c06a-c8c3-4a9c-8601-fb6373371195.png"
+      ],
+      "record": "portward25speech.prompt.json",
+      "recorded_output": "exec-e255c06a-c8c3-4a9c-8601-fb6373371195.png",
+      "name_matches": true
+    },
+    "presidium25.png": {
+      "sha256": "738cde6e1312f1cda874a2f68c11821f09e2f5d6f19341958ae65ae3969499cb",
+      "originals": [
+        "exec-0f2d9918-c16e-4999-87c6-ed8b665dd741.png"
+      ],
+      "record": "presidium25.prompt.json",
+      "recorded_output": "exec-0f2d9918-c16e-4999-87c6-ed8b665dd741.png",
+      "name_matches": true
+    },
+    "presidium25speech.png": {
+      "sha256": "c247f1477108452de4cea495e48b290b692290df043ed136b8044e9e4524fff6",
+      "originals": [
+        "exec-6ad645b6-efd2-438a-bcf2-615d9eea3910.png"
+      ],
+      "record": "presidium25speech.prompt.json",
+      "recorded_output": "exec-6ad645b6-efd2-438a-bcf2-615d9eea3910.png",
+      "name_matches": true
+    },
+    "presshands25.png": {
+      "sha256": "5dc3601fa34ea7b1f8093d7a2481a79c2be0e42b00345fe6a0523150be0dfeeb",
+      "originals": [
+        "exec-2c5996ff-040a-41a7-b4ec-766f87c38d1a.png"
+      ],
+      "record": "presshands25.prompt.json",
+      "recorded_output": "exec-2c5996ff-040a-41a7-b4ec-766f87c38d1a.png",
+      "name_matches": true
+    },
+    "presshands25speech.png": {
+      "sha256": "d6dac4894891f7bd9dc9d5f80cf4474ce93b53b5e41cf43614ca930b4da223be",
+      "originals": [
+        "exec-ad66731f-c912-4898-a054-d76b43a34213.png"
+      ],
+      "record": "presshands25speech.prompt.json",
+      "recorded_output": "exec-ad66731f-c912-4898-a054-d76b43a34213.png",
+      "name_matches": true
+    },
+    "presswheel25.png": {
+      "sha256": "9633755198b99e41b8ffce810617fd26e61dc62f9f628d2aa452f7f7bd8146ac",
+      "originals": [
+        "exec-088ca950-4744-4cac-9b4e-cdd2d091e2b1.png"
+      ],
+      "record": "presswheel25.prompt.json",
+      "recorded_output": "exec-088ca950-4744-4cac-9b4e-cdd2d091e2b1.png",
+      "name_matches": true
+    },
+    "procession25.png": {
+      "sha256": "f6d353488c1da16d3060d68476c04e4c0f359b603efc0d5039d0efd462294918",
+      "originals": [
+        "exec-606ba976-f6da-47bb-8cee-4029c6b86edb.png"
+      ],
+      "record": "procession25.prompt.json",
+      "recorded_output": "exec-606ba976-f6da-47bb-8cee-4029c6b86edb.png",
+      "name_matches": true
+    },
+    "prosthesis25.png": {
+      "sha256": "0f009a2bdb6c850bec3d3c7f51f18c76e8a5107e449586dcff455389b0766135",
+      "originals": [
+        "exec-0a534a86-0510-408c-8ed2-e9e238ca5314.png"
+      ],
+      "record": "prosthesis25.prompt.json",
+      "recorded_output": "exec-0a534a86-0510-408c-8ed2-e9e238ca5314.png",
+      "name_matches": true
+    },
+    "prosthesis25speech.png": {
+      "sha256": "27d6530fad21da4ff5c728f38ee9b4a754576ab865baeb96fa8531f7c8e6e07e",
+      "originals": [
+        "exec-d78d8cac-732c-4522-8741-c0bfdb961d37.png"
+      ],
+      "record": "prosthesis25speech.prompt.json",
+      "recorded_output": "exec-d78d8cac-732c-4522-8741-c0bfdb961d37.png",
+      "name_matches": true
+    },
+    "proxyvault25.png": {
+      "sha256": "fe2d1ab26d53b529f9f56f5b3edc277cf701e2ab6712226c58c3f88435991a35",
+      "originals": [
+        "exec-d819aa2a-a014-450c-9022-ea266bd2e640.png"
+      ],
+      "record": "proxyvault25.prompt.json",
+      "recorded_output": "exec-d819aa2a-a014-450c-9022-ea266bd2e640.png",
+      "name_matches": true
+    },
+    "quaykey25.png": {
+      "sha256": "127d806595e0ce414be8a99b316f32674be151ae4dc7b4e89c34683d19f9861d",
+      "originals": [
+        "exec-728b062b-127e-45e3-a9e8-5be0c8dbbb3c.png"
+      ],
+      "record": "quaykey25.prompt.json",
+      "recorded_output": "exec-728b062b-127e-45e3-a9e8-5be0c8dbbb3c.png",
+      "name_matches": true
+    },
+    "quayshuttle25.png": {
+      "sha256": "bfee58c6069c089a9d0a759296064b7ec434a5d7f7d3ca2031271185b4fe3bc9",
+      "originals": [
+        "exec-07194ee8-d06e-4035-869a-147a6c318ae9.png"
+      ],
+      "record": "quayshuttle25.prompt.json",
+      "recorded_output": "exec-07194ee8-d06e-4035-869a-147a6c318ae9.png",
+      "name_matches": true
+    },
+    "quorumbay25.png": {
+      "sha256": "5ff2354466bbd0d460cabb030e8619d98954190aaa5b978a66f719fc36ec0aec",
+      "originals": [
+        "exec-b5e3c130-dd30-4fa0-b509-f78db42f8a8c.png"
+      ],
+      "record": "quorumbay25.prompt.json",
+      "recorded_output": "exec-b5e3c130-dd30-4fa0-b509-f78db42f8a8c.png",
+      "name_matches": true
+    },
+    "railprints25.png": {
+      "sha256": "a9f87f9deb37c7e6fa3f886e631bd7f00321f04455d5dfc81937a46e8cdc18e6",
+      "originals": [
+        "exec-d07605db-a867-4cca-a815-f330f09127aa.png"
+      ],
+      "record": "railprints25.prompt.json",
+      "recorded_output": "exec-d07605db-a867-4cca-a815-f330f09127aa.png",
+      "name_matches": true
+    },
+    "rainbrothers25.png": {
+      "sha256": "888f245b650c0534e4c28d433e8d0857777d18874735a27ab374b3fc1ad5d4ae",
+      "originals": [
+        "exec-312064e9-be7d-48f0-88c4-e43efa7b20f3.png"
+      ],
+      "record": "rainbrothers25.prompt.json",
+      "recorded_output": "exec-312064e9-be7d-48f0-88c4-e43efa7b20f3.png",
+      "name_matches": true
+    },
+    "rainfit25.png": {
+      "sha256": "dad1b0534abc1700fe14cf82a8c0f7f24dabffed7bd07690e5b4ccdff897a317",
+      "originals": [
+        "exec-2ff97985-4de3-4110-8845-646a44215a27.png"
+      ],
+      "record": "rainfit25.prompt.json",
+      "recorded_output": "exec-2ff97985-4de3-4110-8845-646a44215a27.png",
+      "name_matches": true
+    },
+    "rainfitrest25.png": {
+      "sha256": "2c9ab70b0f616d6d082179bf11116e83d845d09d8788c24b1d138b04db557952",
+      "originals": [
+        "exec-14223daf-f6da-41a5-922c-f056c49ecfe2.png"
+      ],
+      "record": "rainfitrest25.prompt.json",
+      "recorded_output": "exec-14223daf-f6da-41a5-922c-f056c49ecfe2.png",
+      "name_matches": true
+    },
+    "rainjoin25.png": {
+      "sha256": "e5d87e2d136a8009831164e6642e93582714eb3639c1b012877978171f1723c1",
+      "originals": [
+        "exec-da00d189-fe54-409a-a94b-5f934fe06758.png"
+      ],
+      "record": "rainjoin25.prompt.json",
+      "recorded_output": "exec-da00d189-fe54-409a-a94b-5f934fe06758.png",
+      "name_matches": true
+    },
+    "rainledge25.png": {
+      "sha256": "669d87b0d3c8b77d2bbfc0283d0a0b4a68539e3eceaa7c91d7ba3716e362311e",
+      "originals": [
+        "exec-3c2b60f7-c0d2-4c68-9a4c-315bf2486c31.png"
+      ],
+      "record": "rainledge25.prompt.json",
+      "recorded_output": "exec-3c2b60f7-c0d2-4c68-9a4c-315bf2486c31.png",
+      "name_matches": true
+    },
+    "rainrail25.png": {
+      "sha256": "aac3490b740d0e06cfb256787cc5d7067b9633966e4e34702cfc6ab4a25f537a",
+      "originals": [
+        "exec-6170086f-fb68-4e31-9d21-200e1a7a3005.png"
+      ],
+      "record": "rainrail25.prompt.json",
+      "recorded_output": "exec-6170086f-fb68-4e31-9d21-200e1a7a3005.png",
+      "name_matches": true
+    },
+    "rainrest25.png": {
+      "sha256": "1638cafe7a12ffecc7a2388de0a5d6e2369b32913a1e021fd4e491b084fa0912",
+      "originals": [
+        "exec-dca1518c-d2f9-49b1-bb32-a2dc1438cc99.png"
+      ],
+      "record": "rainrest25.prompt.json",
+      "recorded_output": "exec-dca1518c-d2f9-49b1-bb32-a2dc1438cc99.png",
+      "name_matches": true
+    },
+    "rationbay25.png": {
+      "sha256": "532226970de032be02edc752613c6698cb9d0d722de8f08b6400a70e0fa5e58f",
+      "originals": [
+        "exec-52249591-a4e9-4886-9054-f9b3ce8c250f.png"
+      ],
+      "record": "rationbay25.prompt.json",
+      "recorded_output": "exec-52249591-a4e9-4886-9054-f9b3ce8c250f.png",
+      "name_matches": true
+    },
+    "rationcuts25.png": {
+      "sha256": "04a1b4bef3a43a4dc208f19ec2ee89ba74492a104bd4bf64fc623b0c5e0eba96",
+      "originals": [
+        "exec-ee57246a-60aa-40e0-afba-61b9508e3d49.png"
+      ],
+      "record": "rationcuts25.prompt.json",
+      "recorded_output": "exec-ee57246a-60aa-40e0-afba-61b9508e3d49.png",
+      "name_matches": true
+    },
+    "readbay25.png": {
+      "sha256": "f655301f87cdbbaf39d9526075ad021ab81427a9bd1ff3c5141788e359224b42",
+      "originals": [
+        "exec-2ab7e001-5e18-458e-827f-3e93b91fcef4.png"
+      ],
+      "record": null,
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "receiptseat25.png": {
+      "sha256": "44b2abf8d818d1d5fa197f4ce4171507b2b23b20c657edb9a172bab18a024082",
+      "originals": [
+        "exec-764c4087-b1c0-4980-8ad6-566f4f322f55.png"
+      ],
+      "record": "receiptseat25.prompt.json",
+      "recorded_output": "exec-764c4087-b1c0-4980-8ad6-566f4f322f55.png",
+      "name_matches": true
+    },
+    "receiptseat25speech.png": {
+      "sha256": "5c3e7ddc7a992a921ce9805394720fc7e5d28e62c0cd4a169aae544fdb0ecb58",
+      "originals": [
+        "exec-0915aacc-7149-42d7-a8c6-a99b6ce490f4.png"
+      ],
+      "record": "receiptseat25speech.prompt.json",
+      "recorded_output": "exec-0915aacc-7149-42d7-a8c6-a99b6ce490f4.png",
+      "name_matches": true
+    },
+    "recordshelf25.png": {
+      "sha256": "8a509b61e8e65ff8a76896c65fce3ca2fc78c80d84bf613920e8639099652168",
+      "originals": [
+        "exec-f996351c-cb1e-4d22-8922-4283f1515c76.png"
+      ],
+      "record": "recordshelf25.prompt.json",
+      "recorded_output": "exec-f996351c-cb1e-4d22-8922-4283f1515c76.png",
+      "name_matches": true
+    },
+    "red23speech.png": {
+      "sha256": "c145ea3cea3ac683d341c71a7ed2c8d5aadadd005a85d8d9bec1619cd15cab29",
+      "originals": [
+        "exec-21b25664-c983-4c11-91ae-1907126f57f1.png"
+      ],
+      "record": "red23speech.prompt.json",
+      "recorded_output": "exec-21b25664-c983-4c11-91ae-1907126f57f1.png",
+      "name_matches": true
+    },
+    "redentry25.png": {
+      "sha256": "6726fc69bdf2769e344dad4112ce994d98b5710b27b7ea522adc44f589b26bd7",
+      "originals": [
+        "exec-ebded640-0ea8-4adb-a6c1-bd25722d3b6d.png"
+      ],
+      "record": "redentry25.prompt.json",
+      "recorded_output": "exec-ebded640-0ea8-4adb-a6c1-bd25722d3b6d.png",
+      "name_matches": true
+    },
+    "regent25.png": {
+      "sha256": "f3ce042df76a44eddb8f227bcece818e9ef7fb20e405588b63ac242467124d48",
+      "originals": [
+        "exec-9ccca61e-ed96-4fb7-b88e-e3588dc6affd.png"
+      ],
+      "record": "regent25.prompt.json",
+      "recorded_output": "exec-9ccca61e-ed96-4fb7-b88e-e3588dc6affd.png",
+      "name_matches": true
+    },
+    "regent25speech.png": {
+      "sha256": "7458dae934b22f8732663b6c9989e3cb501a8b9eb9eb4fbb2e9c3a8ae9295c0c",
+      "originals": [
+        "exec-713d9492-fcef-4212-809b-5fa752d07c0b.png"
+      ],
+      "record": "regent25speech.prompt.json",
+      "recorded_output": "exec-713d9492-fcef-4212-809b-5fa752d07c0b.png",
+      "name_matches": true
+    },
+    "register25a.png": {
+      "sha256": "05313a94ddf3d5936b6d8200be897a56667cc9605716a6c185c4db77da2a3475",
+      "originals": [
+        "exec-02feab4a-cfc8-49bd-b1fc-de40c8cd1543.png"
+      ],
+      "record": "register25a.prompt.json",
+      "recorded_output": "exec-02feab4a-cfc8-49bd-b1fc-de40c8cd1543.png",
+      "name_matches": true
+    },
+    "register25b.png": {
+      "sha256": "a08c5751c23bbeca82eb3aef378fd0d0c85b69277fca3f9be55421d808cc16bf",
+      "originals": [
+        "exec-7bac23c6-c5cd-4d2b-b196-faf74d6a193f.png"
+      ],
+      "record": "register25b.prompt.json",
+      "recorded_output": "exec-7bac23c6-c5cd-4d2b-b196-faf74d6a193f.png",
+      "name_matches": true
+    },
+    "register25c.png": {
+      "sha256": "0672b4e77e4eee1324de78745148627a0b7116a1a1a32797a6939e32faa2e8b6",
+      "originals": [
+        "exec-6b6f3fec-34ba-4eff-9c33-b1b2cbfeecfa.png"
+      ],
+      "record": "register25c.prompt.json",
+      "recorded_output": "exec-6b6f3fec-34ba-4eff-9c33-b1b2cbfeecfa.png",
+      "name_matches": true
+    },
+    "register25d.png": {
+      "sha256": "a88fa7b579eea03cfe9fe12916b0b24a7ecbc250d97b0e637a2d890f3fb87af4",
+      "originals": [
+        "exec-2efb1c3c-9f90-4798-b3c7-9c8857e20482.png"
+      ],
+      "record": "register25d.prompt.json",
+      "recorded_output": "exec-2efb1c3c-9f90-4798-b3c7-9c8857e20482.png",
+      "name_matches": true
+    },
+    "register25e.png": {
+      "sha256": "6023990bf292ceb63d1710771d4182c63dc5adbfd6592615a511195e1707658d",
+      "originals": [
+        "exec-8d1aaa7e-f8dd-4cff-a4f9-341183b34019.png"
+      ],
+      "record": "register25e.prompt.json",
+      "recorded_output": "exec-8d1aaa7e-f8dd-4cff-a4f9-341183b34019.png",
+      "name_matches": true
+    },
+    "registryrain25.png": {
+      "sha256": "8debbdf7782cd5f4f42aaf4460b19b94f503708abb21023e6cbd0ee5e68b0468",
+      "originals": [
+        "exec-0b6d410f-ca7c-4f85-9e46-b41af7eaec14.png"
+      ],
+      "record": "registryrain25.prompt.json",
+      "recorded_output": "exec-0b6d410f-ca7c-4f85-9e46-b41af7eaec14.png",
+      "name_matches": true
+    },
+    "regworkers25.png": {
+      "sha256": "a8ffb71f9f47519e8b87292d8d590027c05ce6d1b2baeeade66cb1f303415331",
+      "originals": [
+        "exec-d091532c-ef00-4111-9e00-d0a0d4ad3914.png"
+      ],
+      "record": "regworkers25.prompt.json",
+      "recorded_output": "exec-d091532c-ef00-4111-9e00-d0a0d4ad3914.png",
+      "name_matches": true
+    },
+    "regworkers25speech.png": {
+      "sha256": "c60ae8dde518eaf17f51e70f4f55e46deafecc0a21cea22c58ae75a28d802531",
+      "originals": [
+        "exec-eb2a9842-4661-402d-88e3-243a8faca7ab.png"
+      ],
+      "record": "regworkers25speech.prompt.json",
+      "recorded_output": "exec-eb2a9842-4661-402d-88e3-243a8faca7ab.png",
+      "name_matches": true
+    },
+    "relaydrawer25.png": {
+      "sha256": "85bb262d653d33514f0814eddcefa690c2c6e92aad0bbe6798eaa2dcc99d61a4",
+      "originals": [
+        "exec-3350dd54-34bd-418a-b4b9-56f945e44b68.png"
+      ],
+      "record": "relaydrawer25.prompt.json",
+      "recorded_output": "exec-3350dd54-34bd-418a-b4b9-56f945e44b68.png",
+      "name_matches": true
+    },
+    "relayvote25.png": {
+      "sha256": "dff3574090dc65d9f392b574b9f5ae1e3e0ed89bf8ff91441102a510a4aac177",
+      "originals": [
+        "exec-e5bcd368-36fe-46ce-98c0-c73a9692e42c.png"
+      ],
+      "record": "relayvote25.prompt.json",
+      "recorded_output": "exec-e5bcd368-36fe-46ce-98c0-c73a9692e42c.png",
+      "name_matches": true
+    },
+    "rememberlight25.png": {
+      "sha256": "29ba475203909c0d72e2a93acbe83ec2dc5efa690f3be078d2e5e1810630680c",
+      "originals": [
+        "exec-924108b6-b17f-4207-9cbb-c296afb8e072.png"
+      ],
+      "record": "rememberlight25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "returnsign25.png": {
+      "sha256": "74be4c3e9860187e1aa8d2e5f93b995eea1d241b00342499d894df222a10659c",
+      "originals": [
+        "exec-9cc64d7b-e32e-47ca-8f0f-7e6da992023c.png"
+      ],
+      "record": "returnsign25.prompt.json",
+      "recorded_output": "exec-9cc64d7b-e32e-47ca-8f0f-7e6da992023c.png",
+      "name_matches": true
+    },
+    "reviewblink25.png": {
+      "sha256": "b211fa08ac43c1c7942da9df4b95ba415da6bab1f6ccb1fcfdb81e1e15f300d5",
+      "originals": [
+        "exec-1f34b361-c425-4dda-bcfb-75ae6059f813.png"
+      ],
+      "record": "reviewblink25.prompt.json",
+      "recorded_output": "exec-1f34b361-c425-4dda-bcfb-75ae6059f813.png",
+      "name_matches": true
+    },
+    "reviewroom25.png": {
+      "sha256": "349725926c519ed11e853aa051cbc756c3625953ceb06311fcf1af2fec8d0f8a",
+      "originals": [
+        "exec-ddcf34ff-36e0-4116-98df-9443f79f3925.png"
+      ],
+      "record": "reviewroom25.prompt.json",
+      "recorded_output": "exec-ddcf34ff-36e0-4116-98df-9443f79f3925.png",
+      "name_matches": true
+    },
+    "ringberth25b.png": {
+      "sha256": "10ada042ebfcd73f50926470c087d7dd0ad62c32371683505e6574745aed7f2b",
+      "originals": [
+        "exec-cfbc6cf8-4568-4260-a52b-5614d254aa93.png"
+      ],
+      "record": "ringberth25b.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "ringcargo25.png": {
+      "sha256": "0ed99b61d2f887a08b4c67ba639daa59b4ff765f89b7722124ea7196da84cbac",
+      "originals": [
+        "exec-cafe5274-8dcd-4764-a577-fb78016c611e.png"
+      ],
+      "record": "ringcargo25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "ringcrew25.png": {
+      "sha256": "68c80aec18a3f60b5ed113c44c65a60e7acd3208eb0b350b652566428c031cbb",
+      "originals": [
+        "exec-adb1a88c-058d-45d5-8a9d-c8d1b3d712da.png"
+      ],
+      "record": "ringcrew25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "ringcrew25speech.png": {
+      "sha256": "52594987dda4076a8dc65d59b802caf560da7f63c93a3a49bcd109db402bdecf",
+      "originals": [
+        "exec-264c6b0d-dc71-4362-8d35-be87e048ca7f.png"
+      ],
+      "record": "ringcrew25speech.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "ringfolio25.png": {
+      "sha256": "1d2b5ce6560c5d3ef345e060b7cd6ee0c8d5983cad272d6e0e69e9b8c9755595",
+      "originals": [
+        "exec-23ffe7a5-858d-49a2-8bd8-8b7d77712884.png"
+      ],
+      "record": "ringfolio25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "ringprivacy25.png": {
+      "sha256": "5d2af2ec9e48b4d559ab5340b61ce15ca8a7d23dd8722a8632d95a65ed522113",
+      "originals": [
+        "exec-0f19171c-74bc-41e6-90ef-34180d772c70.png"
+      ],
+      "record": "ringprivacy25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "riverfish25.png": {
+      "sha256": "476da6cb9d0798a77dab9ae4e90a5381feaf9304331979725179c4ccc5993c25",
+      "originals": [
+        "exec-73440d6f-e54a-4144-91ca-445dce4867e0.png"
+      ],
+      "record": "riverfish25.prompt.json",
+      "recorded_output": "exec-73440d6f-e54a-4144-91ca-445dce4867e0.png",
+      "name_matches": true
+    },
+    "riverservice25.png": {
+      "sha256": "835129883372ae35633b4b06e128f117317d5754909100e77cbc3578fc16fab8",
+      "originals": [
+        "exec-dc388ad4-c07b-46b2-ba66-ab5a94f37b3f.png"
+      ],
+      "record": "riverservice25.prompt.json",
+      "recorded_output": "exec-dc388ad4-c07b-46b2-ba66-ab5a94f37b3f.png",
+      "name_matches": true
+    },
+    "riverservice25speech.png": {
+      "sha256": "b75b37a8636b25efdd00fcba1006c5fff421b32ec0393b849b948e26d410faad",
+      "originals": [
+        "exec-f6c05f31-12f0-4445-9f3e-df39b5a56fed.png"
+      ],
+      "record": "riverservice25speech.prompt.json",
+      "recorded_output": "exec-f6c05f31-12f0-4445-9f3e-df39b5a56fed.png",
+      "name_matches": true
+    },
+    "riverstove25.png": {
+      "sha256": "61ad7f6d4ebcf4007f624c7e11003c25d8e3f81ac09cf7f6cbf3d10335e87cb9",
+      "originals": [
+        "exec-8c482534-deae-47d0-800b-8978ac7c718f.png"
+      ],
+      "record": "riverstove25.prompt.json",
+      "recorded_output": "exec-8c482534-deae-47d0-800b-8978ac7c718f.png",
+      "name_matches": true
+    },
+    "riverwatch25.png": {
+      "sha256": "983e6b63377022a876a6dae8e08a0dafd4d36974a3fa1c5c12e0bf22f4f691c6",
+      "originals": [
+        "exec-8fca3a79-63c1-4f1e-8908-df82fcbd6ae6.png"
+      ],
+      "record": "riverwatch25.prompt.json",
+      "recorded_output": "exec-8fca3a79-63c1-4f1e-8908-df82fcbd6ae6.png",
+      "name_matches": true
+    },
+    "riverwatch25speech.png": {
+      "sha256": "dbca9493b7003c0fedce207b035bb1e01c066c43cfeb015c90abbbb8c6b218d1",
+      "originals": [
+        "exec-796b156a-db19-4101-9828-365c5700128e.png"
+      ],
+      "record": "riverwatch25speech.prompt.json",
+      "recorded_output": "exec-796b156a-db19-4101-9828-365c5700128e.png",
+      "name_matches": true
+    },
+    "rollcast25.png": {
+      "sha256": "b55b39961f21675a24abb84dfd846675f54e879726d387240b78fa1ae3419e6f",
+      "originals": [
+        "exec-80f69b1a-7fcb-41fa-a2d6-bf5c2de5b065.png"
+      ],
+      "record": "rollcast25.prompt.json",
+      "recorded_output": "exec-80f69b1a-7fcb-41fa-a2d6-bf5c2de5b065.png",
+      "name_matches": true
+    },
+    "rollcast25speech.png": {
+      "sha256": "2ebdd72a55f62b7524fa653a45301e00ecce7cf29cf8dfc8ba74df367dfe28fd",
+      "originals": [
+        "exec-64ab046c-a16c-4f23-88ff-bea0621e2256.png"
+      ],
+      "record": "rollcast25speech.prompt.json",
+      "recorded_output": "exec-64ab046c-a16c-4f23-88ff-bea0621e2256.png",
+      "name_matches": true
+    },
+    "rollporch25.png": {
+      "sha256": "e27b995e90138b71f2dd8e38d54b14bfd627ff56d1c6b13a0bba5e14a9536296",
+      "originals": [
+        "exec-d6092ddc-d39c-4767-ae7f-c5b66834f0f1.png"
+      ],
+      "record": "rollporch25.prompt.json",
+      "recorded_output": "exec-d6092ddc-d39c-4767-ae7f-c5b66834f0f1.png",
+      "name_matches": true
+    },
+    "roomservice25.png": {
+      "sha256": "506b0f968828c5cd3b66741a63f8943ccb7f1a5c89041d94554cfb8066819845",
+      "originals": [
+        "exec-ef93bb40-dba3-4ad1-be40-8c6a9b975185.png"
+      ],
+      "record": "roomservice25.prompt.json",
+      "recorded_output": "exec-ef93bb40-dba3-4ad1-be40-8c6a9b975185.png",
+      "name_matches": true
+    },
+    "routelab25.png": {
+      "sha256": "646c74703f238db5a33491e0aa4d9a0d7bdf750f0460abc58104dae5259309c1",
+      "originals": [
+        "exec-488a4977-4274-4846-a874-ef358cfecf8a.png"
+      ],
+      "record": "routelab25.prompt.json",
+      "recorded_output": "exec-488a4977-4274-4846-a874-ef358cfecf8a.png",
+      "name_matches": true
+    },
+    "routevault25.png": {
+      "sha256": "3de998b05eae3981a617fad8cad2e27dfa844497e3c9cf524668faa0b3dd0384",
+      "originals": [
+        "exec-69a44594-7f43-4faf-8551-dac45646b969.png"
+      ],
+      "record": "routevault25.prompt.json",
+      "recorded_output": "exec-69a44594-7f43-4faf-8551-dac45646b969.png",
+      "name_matches": true
+    },
+    "sailbay25.png": {
+      "sha256": "2ee3c28fa665ff5edda142bc6d0a2d6d59b0fa8cf06db766166c2a12c9a68f03",
+      "originals": [
+        "exec-1e72c752-0470-402e-88d6-e9a8c5975830.png"
+      ],
+      "record": "sailbay25.prompt.json",
+      "recorded_output": "exec-1e72c752-0470-402e-88d6-e9a8c5975830.png",
+      "name_matches": true
+    },
+    "scalefile25.png": {
+      "sha256": "e5516dcec05fbcf4f712d785576514c946b9512cd68ce843a0c243016233bb2c",
+      "originals": [
+        "exec-65881f4b-a144-426c-a219-992e234e9a44.png"
+      ],
+      "record": "scalefile25.prompt.json",
+      "recorded_output": "exec-65881f4b-a144-426c-a219-992e234e9a44.png",
+      "name_matches": true
+    },
+    "schoolnorth25.png": {
+      "sha256": "ef8f8acb9ff94610bdd12b502cd013245f8956c8731918f6e478fed087a6b228",
+      "originals": [
+        "exec-7428858c-f85c-4be7-b003-d8eb0ee9c71c.png"
+      ],
+      "record": "schoolnorth25.prompt.json",
+      "recorded_output": "exec-7428858c-f85c-4be7-b003-d8eb0ee9c71c.png",
+      "name_matches": true
+    },
+    "schoolnorth25speech.png": {
+      "sha256": "55d125b08c46afed3c459046fe612b415da344cb2cfa6ac1330cfdeaf4819a1a",
+      "originals": [
+        "exec-ce473f8d-09b7-42ca-b305-04000acaf0ea.png"
+      ],
+      "record": "schoolnorth25speech.prompt.json",
+      "recorded_output": "exec-ce473f8d-09b7-42ca-b305-04000acaf0ea.png",
+      "name_matches": true
+    },
+    "seaclerk25.png": {
+      "sha256": "c7690d00e39491721ad9735ba8024105881feea55daca52687c10c746fe3df40",
+      "originals": [
+        "exec-a8a91d9e-1644-47e3-b186-f932ea68dac7.png"
+      ],
+      "record": "seaclerk25.prompt.json",
+      "recorded_output": "exec-a8a91d9e-1644-47e3-b186-f932ea68dac7.png",
+      "name_matches": true
+    },
+    "seamtogether.png": {
+      "sha256": "34425514808e2f2db98a9098bb02bf9f57ff14b8a7b73d785de638e0dca55594",
+      "originals": [
+        "exec-3d85b09f-158e-4840-9715-d36ae3112206.png"
+      ],
+      "record": "seamtogether.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "searail25.png": {
+      "sha256": "3bd9b7dfbdf11524d1aa14a9196ea09bca368ecf50ae43244f4370c31c26531a",
+      "originals": [
+        "exec-b3eebb8c-c494-4ae1-8c9f-55f425de8865.png"
+      ],
+      "record": "searail25.prompt.json",
+      "recorded_output": "exec-b3eebb8c-c494-4ae1-8c9f-55f425de8865.png",
+      "name_matches": true
+    },
+    "shafttest25.png": {
+      "sha256": "c952226f6be59fca5a8db9e5237221ea1e329095316c93950f8bd2dea73585fd",
+      "originals": [
+        "exec-0327fb62-2bbb-4081-9b83-1bd036a9348a.png"
+      ],
+      "record": "shafttest25.prompt.json",
+      "recorded_output": "exec-0327fb62-2bbb-4081-9b83-1bd036a9348a.png",
+      "name_matches": true
+    },
+    "shelter25.png": {
+      "sha256": "0491be22724eef7f8748c3bc5b50813550d80b69eee07de2ff231d1638e4b2d7",
+      "originals": [
+        "exec-6cc8e8b2-bf5f-4c79-8459-6edbb0ca50c8.png"
+      ],
+      "record": null,
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "sheltercel25.png": {
+      "sha256": "f8fc482b17891a1b29cfd85dcf61799e3501403be38a40a6d846967973d5dd21",
+      "originals": [
+        "exec-38953754-ed1a-41ab-86a5-04489fbc30f2.png"
+      ],
+      "record": null,
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "shiftclear25.png": {
+      "sha256": "101c24376c302371c14b8daf5125dc8ead523a2cce6caa1cdb54a0265278fa81",
+      "originals": [
+        "exec-5f2b3da6-c596-4dae-88d3-f214e7d77f04.png"
+      ],
+      "record": "shiftclear25.prompt.json",
+      "recorded_output": "exec-5f2b3da6-c596-4dae-88d3-f214e7d77f04.png",
+      "name_matches": true
+    },
+    "shiftclear25speech.png": {
+      "sha256": "9e6d11358f122492c9fc63184baf4f6c7e00770c9278ed09c4cef404b195af34",
+      "originals": [
+        "exec-9788a592-bdf8-4b2e-8964-df352db7d9ec.png"
+      ],
+      "record": "shiftclear25speech.prompt.json",
+      "recorded_output": "exec-9788a592-bdf8-4b2e-8964-df352db7d9ec.png",
+      "name_matches": true
+    },
+    "shoeberth25.png": {
+      "sha256": "a0f7383149f65dd1d0a5a82aa946365e4a2292d8bb5818d62326ca2a6aada4c1",
+      "originals": [
+        "exec-411adee0-32ed-41fc-8432-b6d21b3bf74b.png"
+      ],
+      "record": "shoeberth25.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "sixbrake25.png": {
+      "sha256": "8427aae22318d2fa9f9f03caf2524a2975652fb37b0cb2e248f607bd5ce383f0",
+      "originals": [
+        "exec-7a6b3392-4291-47ac-b0cc-4d584153e6ba.png"
+      ],
+      "record": "sixbrake25.prompt.json",
+      "recorded_output": "exec-7a6b3392-4291-47ac-b0cc-4d584153e6ba.png",
+      "name_matches": true
+    },
+    "sleeveup25.png": {
+      "sha256": "789cbc9f9a6167328dd26a404d2006318f803ba0484fa7fc9b56b8298a2d1d75",
+      "originals": [
+        "exec-9ea69f8b-5371-44ff-abc1-33fa23c1f697.png"
+      ],
+      "record": "sleeveup25.prompt.json",
+      "recorded_output": "exec-9ea69f8b-5371-44ff-abc1-33fa23c1f697.png",
+      "name_matches": true
+    },
+    "smallshoes25.png": {
+      "sha256": "9c5686d7a2de3dcbad21971b5a3c5e5df7beb4368ceddcb5c84d28f514df1eae",
+      "originals": [
+        "exec-992e7098-a849-46d7-af12-03d7a1a46a04.png"
+      ],
+      "record": "smallshoes25.prompt.json",
+      "recorded_output": "exec-992e7098-a849-46d7-af12-03d7a1a46a04.png",
+      "name_matches": true
+    },
+    "soakednote25.png": {
+      "sha256": "bf618d85f404dc40a70d678e7d9709e00f1501a92eb5e904dd99af1bf560cc8f",
+      "originals": [
+        "exec-cf938823-3235-4be1-af2f-1c4905cf5241.png"
+      ],
+      "record": "soakednote25.prompt.json",
+      "recorded_output": "exec-cf938823-3235-4be1-af2f-1c4905cf5241.png",
+      "name_matches": true
+    },
+    "souplift25.png": {
+      "sha256": "6ba3aa4351c2f6a1f785947e76e2eab73410aa38e780eeb0b60a354676a87352",
+      "originals": [
+        "exec-eeb30d99-c1f3-4e4b-a2f0-4f48b7d8140d.png"
+      ],
+      "record": "souplift25.prompt.json",
+      "recorded_output": "exec-eeb30d99-c1f3-4e4b-a2f0-4f48b7d8140d.png",
+      "name_matches": true
+    },
+    "soupsettle25.png": {
+      "sha256": "424a1fd4c6f027f63ee1648bb2652ff75c6ed6f31200a041ef3eba917b7a4c55",
+      "originals": [
+        "exec-47dd0c80-15ea-4ab0-86e5-0fe0592b8227.png"
+      ],
+      "record": "soupsettle25.prompt.json",
+      "recorded_output": "exec-47dd0c80-15ea-4ab0-86e5-0fe0592b8227.png",
+      "name_matches": true
+    },
+    "soupward25.png": {
+      "sha256": "354ebcde925693a834adc3aeae05d2287f1b62d524b235de9ddd82489d9db6ad",
+      "originals": [
+        "exec-118fa5c6-a7da-4bd6-88b8-418bc5c7dd5e.png"
+      ],
+      "record": "soupward25.prompt.json",
+      "recorded_output": "exec-118fa5c6-a7da-4bd6-88b8-418bc5c7dd5e.png",
+      "name_matches": true
+    },
+    "southmeal25.png": {
+      "sha256": "ca1093196efb9c591b8f088cdc1178cbe12d252c79eef4016e04afa5c10bb99a",
+      "originals": [
+        "exec-97e1d8fa-0530-485d-8ba1-559b36006669.png"
+      ],
+      "record": "southmeal25.prompt.json",
+      "recorded_output": "exec-97e1d8fa-0530-485d-8ba1-559b36006669.png",
+      "name_matches": true
+    },
+    "southmeal25speech.png": {
+      "sha256": "efe9c004aa48c844dcb3b988cc9186ce2f4fbc016c509b2606149e4306b78e0c",
+      "originals": [
+        "exec-5f0b7ec5-fa34-41c1-9119-e99a350b5cc9.png"
+      ],
+      "record": "southmeal25speech.prompt.json",
+      "recorded_output": "exec-5f0b7ec5-fa34-41c1-9119-e99a350b5cc9.png",
+      "name_matches": true
+    },
+    "southsteps25.png": {
+      "sha256": "9bb65a5dcd19aaba0c0e9d1f28d56f077b55cd496f85aaa884f86fc1b8349bca",
+      "originals": [
+        "exec-149d861e-e62c-4e13-b1f9-3a8310f9486b.png"
+      ],
+      "record": "southsteps25.prompt.json",
+      "recorded_output": "exec-149d861e-e62c-4e13-b1f9-3a8310f9486b.png",
+      "name_matches": true
+    },
+    "southsteps25speech.png": {
+      "sha256": "db81a3c59342f5801766b4e6786ad5bbc5872268dda5de6fcb7ddc34af167bef",
+      "originals": [
+        "exec-0c6a4192-b03e-473b-9bf9-642c3616af2f.png"
+      ],
+      "record": "southsteps25speech.prompt.json",
+      "recorded_output": "exec-0c6a4192-b03e-473b-9bf9-642c3616af2f.png",
+      "name_matches": true
+    },
+    "spares25.png": {
+      "sha256": "c7b3f7702cb2f4a73226505a841382d417dae95f01714f3877442197bfb35b06",
+      "originals": [
+        "exec-32655a49-ef94-4145-9c5d-d738a413d144.png"
+      ],
+      "record": "spares25.prompt.json",
+      "recorded_output": "exec-32655a49-ef94-4145-9c5d-d738a413d144.png",
+      "name_matches": true
+    },
+    "staffnorth25.png": {
+      "sha256": "950a6734d9c8e5baf2c3b5be6ba43c8228e2e2cd9367db5f34a899f34ca7b792",
+      "originals": [
+        "exec-792bfb48-25fe-4e74-9a5d-2ace19f8197c.png"
+      ],
+      "record": "staffnorth25.prompt.json",
+      "recorded_output": "exec-792bfb48-25fe-4e74-9a5d-2ace19f8197c.png",
+      "name_matches": true
+    },
+    "staffnorth25speech.png": {
+      "sha256": "775fcf38245350c76a634f31600c1f743e94a748ab028feae57bf752aea503fd",
+      "originals": [
+        "exec-17ce3733-c9b8-408c-bcba-76f01f242dc5.png"
+      ],
+      "record": "staffnorth25speech.prompt.json",
+      "recorded_output": "exec-17ce3733-c9b8-408c-bcba-76f01f242dc5.png",
+      "name_matches": true
+    },
+    "stairfive25.png": {
+      "sha256": "53e4afe6db59faf5b3267a5599adbbbb05ab898e6b3961427b51b4a8b0496a4e",
+      "originals": [
+        "exec-38621bfc-b0bd-41c3-8e54-e97366d12112.png"
+      ],
+      "record": "stairfive25.prompt.json",
+      "recorded_output": "exec-38621bfc-b0bd-41c3-8e54-e97366d12112.png",
+      "name_matches": true
+    },
+    "standby25.png": {
+      "sha256": "4035934fe1bf3a0528037c96ebe47959cfeb70044d6bdbebfb4ea2210313c501",
+      "originals": [
+        "exec-c9eadf80-b87b-4e7b-be2a-deac5d8b475c.png"
+      ],
+      "record": "standby25.prompt.json",
+      "recorded_output": "exec-c9eadf80-b87b-4e7b-be2a-deac5d8b475c.png",
+      "name_matches": true
+    },
+    "starboy25.png": {
+      "sha256": "58341d4f47dd83b6d435518fa49413d64c1c8a106c186e275bbfbfa303fb7406",
+      "originals": [
+        "exec-8f36649f-2297-4de9-a670-f179f9dc6904.png"
+      ],
+      "record": "starboy25.prompt.json",
+      "recorded_output": "exec-8f36649f-2297-4de9-a670-f179f9dc6904.png",
+      "name_matches": true
+    },
+    "starboy25speech.png": {
+      "sha256": "c07b8f56ae965fdfc447c960172228c24928c667fb2686052e376f4b63aa3634",
+      "originals": [
+        "exec-5da7dab7-110e-440b-8d94-c0703c933594.png"
+      ],
+      "record": "starboy25speech.prompt.json",
+      "recorded_output": "exec-5da7dab7-110e-440b-8d94-c0703c933594.png",
+      "name_matches": true
+    },
+    "staystep25.png": {
+      "sha256": "09d785f8abb0e75c627e03558edf8c88c82dbd99904f21e97051762dc2e25666",
+      "originals": [
+        "exec-efd504cd-0865-4d1b-b8ae-4e00baaf75c0.png"
+      ],
+      "record": "staystep25.prompt.json",
+      "recorded_output": "exec-efd504cd-0865-4d1b-b8ae-4e00baaf75c0.png",
+      "name_matches": true
+    },
+    "staystep25speech.png": {
+      "sha256": "c1b9f9085abb1ae8274ca69d77abc2c8d45f7ed366784de557edc83df10b95f3",
+      "originals": [
+        "exec-2d1e0beb-44cc-4bec-a8ef-802d4dfec627.png"
+      ],
+      "record": "staystep25speech.prompt.json",
+      "recorded_output": "exec-2d1e0beb-44cc-4bec-a8ef-802d4dfec627.png",
+      "name_matches": true
+    },
+    "stepboy25.png": {
+      "sha256": "7179c71cc53ae49e65ec030d9e35eea44fabf4f300f0b2c9fdb4945b9422fbd6",
+      "originals": [
+        "exec-51ce002e-de30-46c7-8c84-d69ce480b2fc.png"
+      ],
+      "record": "stepboy25.prompt.json",
+      "recorded_output": "exec-51ce002e-de30-46c7-8c84-d69ce480b2fc.png",
+      "name_matches": true
+    },
+    "stepboy25speech.png": {
+      "sha256": "c07eb0a45d6c8965e36a1b36bb654eecc8b8e22a3d384140da6bbf057e9e5fa7",
+      "originals": [
+        "exec-c94e0ab7-661d-4645-b53b-769e15ac2d23.png"
+      ],
+      "record": "stepboy25speech.prompt.json",
+      "recorded_output": "exec-c94e0ab7-661d-4645-b53b-769e15ac2d23.png",
+      "name_matches": true
+    },
+    "stepdown25.png": {
+      "sha256": "99cdc64bdfcedc4b1ea19be06ca2bf37b528c58041fe62076404798ef1865a67",
+      "originals": [
+        "exec-a70c60bb-ffa4-42b7-b880-626393382c1f.png"
+      ],
+      "record": "stepdown25.prompt.json",
+      "recorded_output": "exec-a70c60bb-ffa4-42b7-b880-626393382c1f.png",
+      "name_matches": true
+    },
+    "stilldesk25.png": {
+      "sha256": "a86217a90e434db2ee8fc3504ea2fb92c63af7b098e198c8a046d96cb0ccd39a",
+      "originals": [
+        "exec-9cc9b871-fc4e-4417-bf65-d67463bf9bf4.png"
+      ],
+      "record": "stilldesk25.prompt.json",
+      "recorded_output": "exec-9cc9b871-fc4e-4417-bf65-d67463bf9bf4.png",
+      "name_matches": true
+    },
+    "stillexit25.png": {
+      "sha256": "924216defda90660e0ceccff2c40d7f23bc89154f16107edeb13cc7e315e9b59",
+      "originals": [
+        "exec-d854c5b1-ae81-43ef-8070-d3eecbd40690.png"
+      ],
+      "record": "stillexit25.prompt.json",
+      "recorded_output": "exec-d854c5b1-ae81-43ef-8070-d3eecbd40690.png",
+      "name_matches": true
+    },
+    "stilllab25.png": {
+      "sha256": "37f1a6275754f6afb5179c146ce133ba838979980764ea2dd52611c91e667baa",
+      "originals": [
+        "exec-942231ca-5089-40da-8906-fd2781079e14.png"
+      ],
+      "record": "stilllab25.prompt.json",
+      "recorded_output": "exec-942231ca-5089-40da-8906-fd2781079e14.png",
+      "name_matches": true
+    },
+    "stilltools25.png": {
+      "sha256": "0f1df1766127a0aed2905f31683be39cbe40990d6916d07182894407e382212d",
+      "originals": [
+        "exec-d170cd86-4065-4f9d-a694-97b2e9edd409.png"
+      ],
+      "record": "stilltools25.prompt.json",
+      "recorded_output": "exec-d170cd86-4065-4f9d-a694-97b2e9edd409.png",
+      "name_matches": true
+    },
+    "stoneproof25.png": {
+      "sha256": "89bd71bd0523bfaac820769c83c08ddabe18030b265c20ef02505c1a3aed4bd4",
+      "originals": [
+        "exec-6fd67388-be67-41dc-8c50-97dfa5e7077a.png"
+      ],
+      "record": "stoneproof25.prompt.json",
+      "recorded_output": "exec-6fd67388-be67-41dc-8c50-97dfa5e7077a.png",
+      "name_matches": true
+    },
+    "stretcher25.png": {
+      "sha256": "91bffef4d09c0b87ad8ab08f787e3875d54b70bf359449904ac1a2478434db8f",
+      "originals": [
+        "exec-0f30010c-c3be-471f-9a07-09d868649aca.png"
+      ],
+      "record": "stretcher25.prompt.json",
+      "recorded_output": "exec-0f30010c-c3be-471f-9a07-09d868649aca.png",
+      "name_matches": true
+    },
+    "suncommons25.png": {
+      "sha256": "fa3b6325aa78fc18446df6ac5db1ec87708fd199da78ca69ca0fcbe4b2237a51",
+      "originals": [
+        "exec-950bb1ce-2701-4abb-9a3d-78132fb5b05b.png"
+      ],
+      "record": "suncommons25.prompt.json",
+      "recorded_output": "exec-950bb1ce-2701-4abb-9a3d-78132fb5b05b.png",
+      "name_matches": true
+    },
+    "sunfour25.png": {
+      "sha256": "218ec4572b1918b40662c3680500b023c3464f8be396fda718130c9e77d25972",
+      "originals": [
+        "exec-ab5d593f-787a-40b0-a2b6-b7746a5de61f.png"
+      ],
+      "record": "sunfour25.prompt.json",
+      "recorded_output": "exec-ab5d593f-787a-40b0-a2b6-b7746a5de61f.png",
+      "name_matches": true
+    },
+    "sunhall25.png": {
+      "sha256": "6dc3422b3dd3154726b6fb0291e6827ee998a84dcf29450664078067504c7aa0",
+      "originals": [
+        "exec-5124f593-7993-456a-9ee6-1371374a47ee.png"
+      ],
+      "record": "sunhall25.prompt.json",
+      "recorded_output": "exec-5124f593-7993-456a-9ee6-1371374a47ee.png",
+      "name_matches": true
+    },
+    "sunoff25.png": {
+      "sha256": "1ca4772ae5d76f3f7777bfef1ab020943e9ca6d2a4e841dae486541474830e23",
+      "originals": [
+        "exec-d0282954-f626-4289-9158-a2549b6d506a.png"
+      ],
+      "record": "sunoff25.prompt.json",
+      "recorded_output": "exec-d0282954-f626-4289-9158-a2549b6d506a.png",
+      "name_matches": true
+    },
+    "sunsample25.png": {
+      "sha256": "491d27874c622955690f7782bd025bd674402a7aacab5c270149483e8d210ec3",
+      "originals": [
+        "exec-fd49933a-0676-4942-8538-3121a1b1459e.png"
+      ],
+      "record": "sunsample25.prompt.json",
+      "recorded_output": "exec-fd49933a-0676-4942-8538-3121a1b1459e.png",
+      "name_matches": true
+    },
+    "sunstacks25.png": {
+      "sha256": "c1aea4a9cc3764ff0fe016c854c786284299e9f618af1e24648b55a335c14690",
+      "originals": [
+        "exec-b2516449-e793-44bf-b9d8-03165dd9885a.png"
+      ],
+      "record": "sunstacks25.prompt.json",
+      "recorded_output": "exec-b2516449-e793-44bf-b9d8-03165dd9885a.png",
+      "name_matches": true
+    },
+    "suntokens25.png": {
+      "sha256": "5449b00526a60cb23a7ca8eba59c3df03e9a87d1837fcc271c2387e6a30ecada",
+      "originals": [
+        "exec-a22f3880-6524-4bc8-8a8d-e1a90247397b.png"
+      ],
+      "record": "suntokens25.prompt.json",
+      "recorded_output": "exec-a22f3880-6524-4bc8-8a8d-e1a90247397b.png",
+      "name_matches": true
+    },
+    "sunward25.png": {
+      "sha256": "9b0669b1099c4cd8516ede10ca96f6b2f230275068fa83379cddbf056d11e1d8",
+      "originals": [
+        "exec-6572b743-cd68-4e91-a54e-4fb69d2f6947.png"
+      ],
+      "record": "sunward25.prompt.json",
+      "recorded_output": "exec-6572b743-cd68-4e91-a54e-4fb69d2f6947.png",
+      "name_matches": true
+    },
+    "sunward25speech.png": {
+      "sha256": "ed849edc2f17c15494f183895ec6a267a1af19bfe9655c2dafc7f29c8b75d39f",
+      "originals": [
+        "exec-ae736c98-7316-4567-b45f-c7cdc58b4518.png"
+      ],
+      "record": "sunward25speech.prompt.json",
+      "recorded_output": "exec-ae736c98-7316-4567-b45f-c7cdc58b4518.png",
+      "name_matches": true
+    },
+    "supperfold25.png": {
+      "sha256": "b027672e2ac01b77c6ed85842b556bce7eae92fd0160d32f9f1de63f42137095",
+      "originals": [
+        "exec-b3735443-9070-48b2-8727-f6d82ceb524b.png"
+      ],
+      "record": "supperfold25.prompt.json",
+      "recorded_output": "exec-b3735443-9070-48b2-8727-f6d82ceb524b.png",
+      "name_matches": true
+    },
+    "supperfold25speech.png": {
+      "sha256": "1ef813fa52561dace3541f2a38e2e13ca3c0eb5f9b67f2de7f2e595ff87a424e",
+      "originals": [
+        "exec-e5a2f2d8-6105-4e18-982a-4847ca62e5e7.png"
+      ],
+      "record": "supperfold25speech.prompt.json",
+      "recorded_output": "exec-e5a2f2d8-6105-4e18-982a-4847ca62e5e7.png",
+      "name_matches": true
+    },
+    "switchlid25.png": {
+      "sha256": "5a4ac76af485eb77124e20548ac966473e996793231513c75d55e6dcb8a5b5dd",
+      "originals": [
+        "exec-0122ab91-c16e-4afd-ab53-6c9410b6779e.png"
+      ],
+      "record": "switchlid25.prompt.json",
+      "recorded_output": "exec-0122ab91-c16e-4afd-ab53-6c9410b6779e.png",
+      "name_matches": true
+    },
+    "tenants25.png": {
+      "sha256": "c06406f8d1a8e2cb801c7b79361c01be7b760c190724b5c4b07f09cccd5cb783",
+      "originals": [
+        "exec-c8c01151-3f47-446c-8a53-b2d2eaec8650.png"
+      ],
+      "record": "tenants25.prompt.json",
+      "recorded_output": "exec-c8c01151-3f47-446c-8a53-b2d2eaec8650.png",
+      "name_matches": true
+    },
+    "tenants25speech.png": {
+      "sha256": "931f5b6814ae36308374d437704279c82b8ca2daf196a59e7e01b1ba4539dff9",
+      "originals": [
+        "exec-320fd8fb-10d0-4f94-9059-df5916eca052.png"
+      ],
+      "record": "tenants25speech.prompt.json",
+      "recorded_output": "exec-320fd8fb-10d0-4f94-9059-df5916eca052.png",
+      "name_matches": true
+    },
+    "threeports25.png": {
+      "sha256": "6a350550ec2acd18989f5b9c0f82ff8a7d882e88f510c4818b4b34d2e1aba458",
+      "originals": [
+        "exec-5119d691-65f8-4c4d-b8d2-42e3a3eb9ea3.png"
+      ],
+      "record": "threeports25.prompt.json",
+      "recorded_output": "exec-5119d691-65f8-4c4d-b8d2-42e3a3eb9ea3.png",
+      "name_matches": true
+    },
+    "threeports25speech.png": {
+      "sha256": "007d824d9250a96e035a504c7019fbddaca2e9459346acc47b0ac3e6414ca03e",
+      "originals": [
+        "exec-f938dd4e-752b-4743-8bdc-3a59161ea4cb.png"
+      ],
+      "record": "threeports25speech.prompt.json",
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "tideshelf25.png": {
+      "sha256": "b58a1d3fad626e6e82b866f3b48ac2601325cdc30aa8579382418e53bcb5ab91",
+      "originals": [
+        "exec-d14a7133-b31f-4021-92b2-56f3fecee208.png"
+      ],
+      "record": "tideshelf25.prompt.json",
+      "recorded_output": "exec-d14a7133-b31f-4021-92b2-56f3fecee208.png",
+      "name_matches": true
+    },
+    "tomorrow25.png": {
+      "sha256": "f6210e80973d39f7fc55501fc6cd3be7648a5becf4414e80028dd5584f43c8d6",
+      "originals": [
+        "exec-1d4c7b34-faf3-48bb-8820-b735c090b867.png"
+      ],
+      "record": "tomorrow25.prompt.json",
+      "recorded_output": "exec-1d4c7b34-faf3-48bb-8820-b735c090b867.png",
+      "name_matches": true
+    },
+    "tomorrow25speech.png": {
+      "sha256": "6ffeb766c0d6b3472e30a425aded85fff6611ac9d804b61d90fa85e21594a1db",
+      "originals": [
+        "exec-19d45038-83ca-48dc-b387-86bbeab340b8.png"
+      ],
+      "record": "tomorrow25speech.prompt.json",
+      "recorded_output": "exec-19d45038-83ca-48dc-b387-86bbeab340b8.png",
+      "name_matches": true
+    },
+    "touch25.png": {
+      "sha256": "8075605cb530368eb752234b1f6ab553f498941522870c801e70127a7e6893d8",
+      "originals": [
+        "exec-2735ab80-40f8-4b6e-98f2-8ef435563bf7.png"
+      ],
+      "record": "touch25.prompt.json",
+      "recorded_output": "exec-2735ab80-40f8-4b6e-98f2-8ef435563bf7.png",
+      "name_matches": true
+    },
+    "touchglass25.png": {
+      "sha256": "dc4cd00e38b50662448e3938ed482af1fd4322c2c38d04a579347af2dd6d9ea2",
+      "originals": [
+        "exec-99c308de-3c3f-48dc-a493-37de953adaee.png"
+      ],
+      "record": null,
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "trainingshell25.png": {
+      "sha256": "0f12cf78d9435bf8e5225cba624d9194b393e7dd1e50bed65f2f21ccf7220382",
+      "originals": [
+        "exec-74a63359-e5f3-4183-acd5-3b3fd597327b.png"
+      ],
+      "record": "trainingshell25.prompt.json",
+      "recorded_output": "exec-74a63359-e5f3-4183-acd5-3b3fd597327b.png",
+      "name_matches": true
+    },
+    "tuckcuff25.png": {
+      "sha256": "785f171c448679c388328e81041c3d5779b80250be9f5dc81637ec18afec3ae4",
+      "originals": [
+        "exec-6328d6f8-d5a3-4164-99d1-45639bd24cae.png"
+      ],
+      "record": "tuckcuff25.prompt.json",
+      "recorded_output": "exec-6328d6f8-d5a3-4164-99d1-45639bd24cae.png",
+      "name_matches": true
+    },
+    "tugclaim25.png": {
+      "sha256": "3fae4d6ca5f3effc09d16a8b78f9ccd5769e1bf301ce61738255c27bd3837f32",
+      "originals": [
+        "exec-1b043e37-972f-43a6-a377-c6e79e42064a.png"
+      ],
+      "record": "tugclaim25.prompt.json",
+      "recorded_output": "exec-1b043e37-972f-43a6-a377-c6e79e42064a.png",
+      "name_matches": true
+    },
+    "tugclaim25speech.png": {
+      "sha256": "bd4b2fe75097c5f07764b742aed6f8686f7aa99dcbda3cad34f985ec7814445b",
+      "originals": [
+        "exec-eec61ce9-a130-4bd9-9611-4f22543042a2.png"
+      ],
+      "record": "tugclaim25speech.prompt.json",
+      "recorded_output": "exec-eec61ce9-a130-4bd9-9611-4f22543042a2.png",
+      "name_matches": true
+    },
+    "twinrise25.png": {
+      "sha256": "88bc1acd04abfb3c39eade31365806d591a6b5f746582ce7fe6e709df6de7f70",
+      "originals": [
+        "exec-97a91820-e687-44b2-8fc4-9abfa2c07f09.png"
+      ],
+      "record": "twinrise25.prompt.json",
+      "recorded_output": "exec-97a91820-e687-44b2-8fc4-9abfa2c07f09.png",
+      "name_matches": true
+    },
+    "twobowls25.png": {
+      "sha256": "ee1431dc7e401d0bb938d6000a4f9a90c70fc2e6acfef7c578831a944b5cfaa6",
+      "originals": [
+        "exec-3eecb817-b8b6-47b0-aa83-2e271ec71ba3.png"
+      ],
+      "record": "twobowls25.prompt.json",
+      "recorded_output": "exec-3eecb817-b8b6-47b0-aa83-2e271ec71ba3.png",
+      "name_matches": true
+    },
+    "twobowls25speech.png": {
+      "sha256": "290612ff10dba738dfc60c91c996b82c99f51053111d54db9542a7baa57670dd",
+      "originals": [
+        "exec-d27dfb4c-7a24-4473-bd04-edd5e4679cf9.png"
+      ],
+      "record": "twobowls25speech.prompt.json",
+      "recorded_output": "exec-d27dfb4c-7a24-4473-bd04-edd5e4679cf9.png",
+      "name_matches": true
+    },
+    "twoways25.png": {
+      "sha256": "ae2da80256e8d5b30d9f86b391b475173e14035d16edeff574ca57be03993172",
+      "originals": [
+        "exec-bb2cbf74-e096-484d-a147-e00674cf1a57.png"
+      ],
+      "record": "twoways25.prompt.json",
+      "recorded_output": "exec-bb2cbf74-e096-484d-a147-e00674cf1a57.png",
+      "name_matches": true
+    },
+    "twoways25speech.png": {
+      "sha256": "87dd70cbd3d0f343208509796c3d2a900970f4ab95041cf2af569c9137324ab3",
+      "originals": [
+        "exec-2c72df06-ef81-4d0e-85e9-60eb0f18d0a1.png"
+      ],
+      "record": "twoways25speech.prompt.json",
+      "recorded_output": "exec-2c72df06-ef81-4d0e-85e9-60eb0f18d0a1.png",
+      "name_matches": true
+    },
+    "verdictbay25.png": {
+      "sha256": "a148ab0e41de4f65501c7997b228e2dafc756a2236d7f67815144b2d712e2da9",
+      "originals": [
+        "exec-be10be56-c12d-4ea3-9b01-d056fa5e1b60.png"
+      ],
+      "record": "verdictbay25.prompt.json",
+      "recorded_output": "exec-be10be56-c12d-4ea3-9b01-d056fa5e1b60.png",
+      "name_matches": true
+    },
+    "visitcast25.png": {
+      "sha256": "9e2e0bebca15b4c8d6285bc6118f8a6856de0ca0abbbe5aea61c228ee4827b1a",
+      "originals": [
+        "exec-311cf6b3-6894-4e35-afe1-156441484e8a.png"
+      ],
+      "record": "visitcast25.prompt.json",
+      "recorded_output": "exec-311cf6b3-6894-4e35-afe1-156441484e8a.png",
+      "name_matches": true
+    },
+    "visitcast25speech.png": {
+      "sha256": "70c0f5c25e663e868cee46a95b581f8f2123daeb124c66ccdd4f983f758e7cff",
+      "originals": [
+        "exec-e80082d2-a26c-449b-9bbf-57fea7b79694.png"
+      ],
+      "record": "visitcast25speech.prompt.json",
+      "recorded_output": "exec-e80082d2-a26c-449b-9bbf-57fea7b79694.png",
+      "name_matches": true
+    },
+    "visithat25.png": {
+      "sha256": "cb266f2a9ad300dc9133914b569783baa3619154efc470dd71e2067ecf17953d",
+      "originals": [
+        "exec-2a1d2c0c-f966-4b0d-945d-3d01dbab197c.png"
+      ],
+      "record": "visithat25.prompt.json",
+      "recorded_output": "exec-2a1d2c0c-f966-4b0d-945d-3d01dbab197c.png",
+      "name_matches": true
+    },
+    "visitorpane25.png": {
+      "sha256": "b412de60f8610aa9b7fb3523bf1dd641d9e1a1a259aaf8c95ea481708c7b5680",
+      "originals": [
+        "exec-2089a785-5006-42ee-ac87-a3012fe48293.png"
+      ],
+      "record": "visitorpane25.prompt.json",
+      "recorded_output": "exec-2089a785-5006-42ee-ac87-a3012fe48293.png",
+      "name_matches": true
+    },
+    "visitorpane25speech.png": {
+      "sha256": "0f1f398f5163116773f60e313c2e6dddae92338a65854e0d21e0965c64c0f769",
+      "originals": [
+        "exec-a4105556-7c29-46df-ab5c-6515b4c8d558.png"
+      ],
+      "record": "visitorpane25speech.prompt.json",
+      "recorded_output": "exec-a4105556-7c29-46df-ab5c-6515b4c8d558.png",
+      "name_matches": true
+    },
+    "visitstock25.png": {
+      "sha256": "23bb57fe619af8c1903e335d14f0aef379ee2fa1b7ae050b14e520065fe9d54f",
+      "originals": [
+        "exec-da1a5151-f24a-4a43-9cba-93eb068549a1.png"
+      ],
+      "record": "visitstock25.prompt.json",
+      "recorded_output": "exec-da1a5151-f24a-4a43-9cba-93eb068549a1.png",
+      "name_matches": true
+    },
+    "wardturn25.png": {
+      "sha256": "d12a7d9567d1d5bbfceef9a9839426a39e33456057fcce5f31b43fb19e62cdce",
+      "originals": [
+        "exec-ba4d4f1b-d7ac-4b6f-b9d9-ed2c5982f792.png"
+      ],
+      "record": "wardturn25.prompt.json",
+      "recorded_output": "exec-ba4d4f1b-d7ac-4b6f-b9d9-ed2c5982f792.png",
+      "name_matches": true
+    },
+    "warmalley25.png": {
+      "sha256": "60263ae488a37b1fcae612c95297e33c80deed14fc856c0059cafdca00d78cd8",
+      "originals": [
+        "exec-e7be533a-a095-4a69-9f52-7f808465dad6.png"
+      ],
+      "record": "warmalley25.prompt.json",
+      "recorded_output": "exec-e7be533a-a095-4a69-9f52-7f808465dad6.png",
+      "name_matches": true
+    },
+    "watchcrew25.png": {
+      "sha256": "97990f5d76fcb81ccf4dd31afca2be0c39ee6a4928e89a7aefb12b3ad4a2966b",
+      "originals": [
+        "exec-8f9e52e9-2449-4cc2-a419-a3ac1b8cf37a.png"
+      ],
+      "record": "watchcrew25.prompt.json",
+      "recorded_output": "exec-8f9e52e9-2449-4cc2-a419-a3ac1b8cf37a.png",
+      "name_matches": true
+    },
+    "watchcrew25speech.png": {
+      "sha256": "cae1d82a822fd1937dfebd13786f48e9aaabe87ee6cf0ba8fec9c5c4db07f169",
+      "originals": [
+        "exec-17f366c8-701a-4e1b-9c22-e186d62ce1e8.png"
+      ],
+      "record": "watchcrew25speech.prompt.json",
+      "recorded_output": "exec-17f366c8-701a-4e1b-9c22-e186d62ce1e8.png",
+      "name_matches": true
+    },
+    "weircrew25.png": {
+      "sha256": "84e77a404adff962c2702d6414d5ff467b305c5517b45c17b600b57828740f6c",
+      "originals": [
+        "exec-8df05646-81fc-45d5-84af-640e32ef3064.png"
+      ],
+      "record": "weircrew25.prompt.json",
+      "recorded_output": "exec-8df05646-81fc-45d5-84af-640e32ef3064.png",
+      "name_matches": true
+    },
+    "weircrew25speech.png": {
+      "sha256": "fe4d297dfc43c3200fb4e904e450fd8a69caa4b58e7b5cc895d2f5b6447bcbf4",
+      "originals": [
+        "exec-6c94d3d8-079b-4a02-b3da-0a6fada782ef.png"
+      ],
+      "record": "weircrew25speech.prompt.json",
+      "recorded_output": "exec-6c94d3d8-079b-4a02-b3da-0a6fada782ef.png",
+      "name_matches": true
+    },
+    "westrail25.png": {
+      "sha256": "6cfe0aa556963d0cee208803f9e761e780a043ba53e8c6da39714651350bcde7",
+      "originals": [
+        "exec-6f612457-317f-461a-92f4-ed0ab64401ec.png"
+      ],
+      "record": "westrail25.prompt.json",
+      "recorded_output": "exec-6f612457-317f-461a-92f4-ed0ab64401ec.png",
+      "name_matches": true
+    },
+    "westwindow25.png": {
+      "sha256": "663ee9e79ecb70a2782525533109a028a258782c1364dbf52e1bcc05b8608915",
+      "originals": [
+        "exec-1e42b944-ae22-4f36-b001-69a7c9d74fa8.png"
+      ],
+      "record": "westwindow25.prompt.json",
+      "recorded_output": "exec-1e42b944-ae22-4f36-b001-69a7c9d74fa8.png",
+      "name_matches": true
+    },
+    "wharfmed25.png": {
+      "sha256": "630ea01532f46ad739a8b5226245fb1dfb0164423db980a659c33933fd26fa8b",
+      "originals": [
+        "exec-e63b4f3c-e656-4dee-8f58-8a70988175b2.png"
+      ],
+      "record": "wharfmed25.prompt.json",
+      "recorded_output": "exec-e63b4f3c-e656-4dee-8f58-8a70988175b2.png",
+      "name_matches": true
+    },
+    "wharfmed25speech.png": {
+      "sha256": "9cb2197a80f785431fc1f5a21261fba82e1f4fcb0d9a531aa6b8f9ab2aeb8907",
+      "originals": [
+        "exec-40827b94-5b3b-4299-9857-f91e0e532ffd.png"
+      ],
+      "record": "wharfmed25speech.prompt.json",
+      "recorded_output": "exec-40827b94-5b3b-4299-9857-f91e0e532ffd.png",
+      "name_matches": true
+    },
+    "windreceiver25.png": {
+      "sha256": "8dc8743f4d2ecf2a82a729cd7ab154e3012861d14da9276db722c18b205b8517",
+      "originals": [
+        "exec-d3b9024e-b0a0-4cf4-9a0f-bca17cf0fb90.png"
+      ],
+      "record": "windreceiver25.prompt.json",
+      "recorded_output": "exec-d3b9024e-b0a0-4cf4-9a0f-bca17cf0fb90.png",
+      "name_matches": true
+    },
+    "winterfolk25.png": {
+      "sha256": "021e3c3b9e76562b095bf2221c82a14d3d515a887a134aef612a69c00a25f5cd",
+      "originals": [
+        "exec-abe8a3b3-57d8-489f-9e64-dabd8c0032ca.png"
+      ],
+      "record": "winterfolk25.prompt.json",
+      "recorded_output": "exec-abe8a3b3-57d8-489f-9e64-dabd8c0032ca.png",
+      "name_matches": true
+    },
+    "winterfolk25speech.png": {
+      "sha256": "87cc27c7664f6e8e0f6622a519d8475713b602f324140091d97cc5971632ced3",
+      "originals": [
+        "exec-3a01bd8b-9edb-45ae-a6f5-c0a0d855d5b3.png"
+      ],
+      "record": "winterfolk25speech.prompt.json",
+      "recorded_output": "exec-3a01bd8b-9edb-45ae-a6f5-c0a0d855d5b3.png",
+      "name_matches": true
+    },
+    "workshoplast25.png": {
+      "sha256": "1c3b44e6d66a4badbdd9a6e534e53c6cf869c713e8d8d2aef0c04204ea893b0c",
+      "originals": [
+        "exec-11917d2c-3f2e-41a4-aa6a-8a3b6e6722f8.png"
+      ],
+      "record": "workshoplast25.prompt.json",
+      "recorded_output": "exec-11917d2c-3f2e-41a4-aa6a-8a3b6e6722f8.png",
+      "name_matches": true
+    },
+    "workshoplast25speech.png": {
+      "sha256": "b143f58e5672154b3b0d9916c6ede4073966ddc2fb87b7537b73ef66c2c86c1b",
+      "originals": [
+        "exec-3052ecbb-1410-41dd-ac2e-1cf109ca82d6.png"
+      ],
+      "record": "workshoplast25speech.prompt.json",
+      "recorded_output": "exec-3052ecbb-1410-41dd-ac2e-1cf109ca82d6.png",
+      "name_matches": true
+    },
+    "writcore25.png": {
+      "sha256": "cd7e52b42d8340083e78a3f3b0bb9d2dff61d1d1979c5e30efa16602cb9d7f83",
+      "originals": [
+        "exec-d026c2e8-d303-4be7-91da-b735de5bd3e3.png"
+      ],
+      "record": "writcore25.prompt.json",
+      "recorded_output": "exec-d026c2e8-d303-4be7-91da-b735de5bd3e3.png",
+      "name_matches": true
+    },
+    "writrail25.png": {
+      "sha256": "6d8d90af16a6bda9bb2251f63f7d424aadfaecb80a54b9f3c83b4d2b3e2aae9d",
+      "originals": [
+        "exec-940fa6e7-3c59-4b8a-bb3c-dc586ca97966.png"
+      ],
+      "record": "writrail25.prompt.json",
+      "recorded_output": "exec-940fa6e7-3c59-4b8a-bb3c-dc586ca97966.png",
+      "name_matches": true
+    },
+    "wutong25.png": {
+      "sha256": "b7ba0f75fd01faf1d41152ecac20791bffe847962eab0b51a6c0bd6232ea8d32",
+      "originals": [
+        "exec-b7fb6af2-fb45-4527-8945-f34c5c2e9cbf.png"
+      ],
+      "record": "wutong25.prompt.json",
+      "recorded_output": "exec-b7fb6af2-fb45-4527-8945-f34c5c2e9cbf.png",
+      "name_matches": true
+    },
+    "xpivot25.png": {
+      "sha256": "161b86a32b3cf3b70439afc8c2842db222ec75b26c61b7af051b1baf888add66",
+      "originals": [
+        "exec-eabf48ba-8d12-4b85-ab20-a8e49d21cb7b.png"
+      ],
+      "record": "xpivot25.prompt.json",
+      "recorded_output": "exec-eabf48ba-8d12-4b85-ab20-a8e49d21cb7b.png",
+      "name_matches": true
+    },
+    "xrig25.png": {
+      "sha256": "ecc75117a579ff97c9a1eec22599b2ed3bdcf0a10875b35b16dc0cb89e786ff1",
+      "originals": [
+        "exec-fd440776-28e5-4788-9ce8-bc3f4bf4a398.png"
+      ],
+      "record": "xrig25.prompt.json",
+      "recorded_output": "exec-fd440776-28e5-4788-9ce8-bc3f4bf4a398.png",
+      "name_matches": true
+    },
+    "xshaft25.png": {
+      "sha256": "fe5659fb4dbc15c0eb50da11de67a6e75beec33ec4197026287ce23cea43f888",
+      "originals": [
+        "exec-fb6c7ee6-257d-4ba4-9874-3e8fb7260aee.png"
+      ],
+      "record": null,
+      "recorded_output": null,
+      "name_matches": false
+    },
+    "day23speech.png": {
+      "sha256": "e88845d27eea8ad5d3d961255701107864dd1bf3a28489e18eb3d93f4c93d87c",
+      "originals": [
+        "exec-e6a49822-665a-4607-a1bc-db623b3a284e.png"
+      ],
+      "record": "day23speech.prompt.json",
+      "recorded_output": "exec-e6a49822-665a-4607-a1bc-db623b3a284e.png",
+      "name_matches": true
+    },
+    "rail23speech.png": {
+      "sha256": "126d34f73899d7e22f8e7001499d7527669455d60d5a8bd61391203cd2088821",
+      "originals": [
+        "exec-07d05455-d961-4bf4-9538-44e13c899313.png"
+      ],
+      "record": "rail23speech.prompt.json",
+      "recorded_output": "exec-07d05455-d961-4bf4-9538-44e13c899313.png",
+      "name_matches": true
+    },
+    "arrival23speech.png": {
+      "sha256": "6e7a62675e799a02fd1365fb983dbba665535b38aff744973e02c4797630d144",
+      "originals": [
+        "exec-aaa77710-d20a-44ce-bb12-0f7efce8a71d.png"
+      ],
+      "record": "arrival23speech.prompt.json",
+      "recorded_output": "exec-aaa77710-d20a-44ce-bb12-0f7efce8a71d.png",
+      "name_matches": true
+    },
+    "redwork23speech.png": {
+      "sha256": "814434f05b0bb933498a766fa9287853a1a1ee38fcaba8cdc52f4e8304cb430a",
+      "originals": [
+        "exec-454aabb2-9b9e-48d6-8de9-fe4fc9bd648f.png"
+      ],
+      "record": "redwork23speech.prompt.json",
+      "recorded_output": "exec-454aabb2-9b9e-48d6-8de9-fe4fc9bd648f.png",
+      "name_matches": true
+    }
+  }
+}

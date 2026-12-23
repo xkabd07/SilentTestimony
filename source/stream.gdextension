@@ -1,0 +1,6 @@
+[configuration]
+entry_symbol = "testimony_writer_init"
+compatibility_minimum = "4.8"
+reloadable = false
+[libraries]
+windows.x86_64 = "TestimonyFilm.x86_64.dll"

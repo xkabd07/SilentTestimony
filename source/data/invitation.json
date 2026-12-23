@@ -1,0 +1,12 @@
+{
+ "version": "street2",
+ "log_prior": 0.0,
+ "evidence_gain": 0.55,
+ "evidence_decay": 0.98,
+ "gain": 0.42,
+ "retention": 0.98,
+ "prior_variance": 1.15,
+ "curiosity": 0.6,
+ "repetition": 1.1,
+ "minimum_uniform_mass": 0.15
+}

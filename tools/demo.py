@@ -1,0 +1,134 @@
+"""Build a reproducible, separate copy of the first chapter. Never edit full game data."""
+from __future__ import annotations
+from pathlib import Path
+import json, shutil, sys, subprocess, os, hashlib, re
+root=Path(__file__).resolve().parents[1]
+src=root / "source"
+game="SilentTestimony"
+stage=root / "demo_stage"
+minor=re.search(r'config/version="\d+\.(\d+)\.',(src/"project.godot").read_text("utf-8-sig"))[1]
+out=root / 'build' / ('ChapterOne'+minor if '--preview' in sys.argv else 'ChapterOne')
+if '--direct-package' in sys.argv:
+    out=root/'release'/'Windows'/('0.'+minor)/'ChapterOne'
+engine=root / "tools/bin/godot/Godot_v4.8-stable_win64_console.exe"
+keep=set("""staffcounter mealcounter waitingpair heshiftspeech spareseat freenote mealwalk mealhold mealport feeport ticketbag feeslot heshift swallows stair27 mealtray twinprint loaderhand loaderbefore dockstylus sealfiber cargoscene railbed magbed chassisdown carbonport transferkit transmission reedrack rushpad datumcg datumcgspeech tidecover metrology gauge nest flowport annex1a annex1b annex1c arc1a arc1b arc1c folk1 residents1 residents1a relic1 closet1 desk1 duo1 jrig staff3 staff3a exhibits1 exhibits2 exhibits3 exhibits4 articulation b bag bhome bhomespeech bodycg brass bspeech cafe cargo clamp doorcg witness22 foyer guestfocus guestfocusspeech guests guestsspeech harbor harborrail homerig j jointcg jspeech kitchen lab loft lucg meetcg morgue office papercg quietroom risecg saltcg tidestep22 soupcg staff1 staff1a staff1speech staff1aspeech staff2 staff2a staff2speech staff2aspeech street title transit waiting wakecg wakeclosed walker watchcg x xhome xhomespeech xspeech""".split())
+keep.update("fingerprint22 waterleaf20 leafwrite20 lidleaf20 leafpush20 pipecheek20 grating20 fronttide20 frontlower20 frontrest20 baydawn20 silkferry20 postboat20 belongings20 ginkgofree20".split())
+keep.update("bifolio20 touchbase20 touchproof20 touchalley20 aperture22 cradle22 lightdock22 keel22".split())
+keep.add("seampick22")
+keep.update("register25"+s for s in "abcde")
+keep.add("clinicstock22")
+keep.add("clinicaltray22")
+keep.update("dovetail22 rainsound22 serving22 cuphold22 soupfloat22 cufflight22 landing22 lastcall22 lastcall22speech couriershoes22 wetflight22 quiettable22 lastwindow22 bootwell22 pulledcase22 bellplate22 morninghand22 readingbow22 opalfilm22 sourceloom22 copyreeds22 leafcourt22 jisign22 bracing22 doublet22 skyseat22 wakeclip22 wakehand22 wakepress22".split())
+keep.update("coauthor20 coquiet20 cospeak20 pagetouch20 quietfile20 courtcounter20".split())
+keep.update(("jicanon20","baicanon20","grip20","pinch20","seats20","cradle20","sluicehand20","gutter20","throat20","pinchpair20"))
+keep.update("housecall20 reread20 supper20 treatyleaf20 subpoena20 bayform20 caller20 mapinlet20 recalllid20 dinnerlid20".split())
+keep.update("bedsides bedcross leftcell coatfascia coatwake homepivot navypivot tancross tanback lunchmat lunchcase stitchproof warptape xuworkarm doublefold".split())
+keep.update(['silkbed','restlens','shuttleback','shuttledetail','palmrest21','hushbench21','seamclosing21','seamclosing21speech','holdj21','drawloop21','pocketlip21','fingerpath21','shipfolio21','sampledial21','belongings21','nibscan21'])
+keep.update(['liaorecord','liaorecordspeech','lurecord','lurecordspeech','lureno','threefold','caseflush','nacre','copystand','coldnumber','watchlesson','watchlessonspeech','catchsmile','catchsmilespeech','behindear','sleeve','twocalendars','memorywharf','refract','jawdeck','cordseal','sleeprig','trig','echocaught','echogaze','echogive','sip','bsleep','bsleepspeech','echocg3speech','soupcgspeech','doorcgspeech','decktide','vaultdesk','foliobase','anatomy','grains','crown','sealspool','bystander','tempostand','labeldesk','unfold','labglass','trays','fiberclip','escrow'])
+keep.update('annex%d%s'%(n,part) for n in (1,2,3) for part in 'abcd')
+keep.update(stem+str(n) for n in (1,2,3) for stem in ('echocg','echoitem','echoextra'))
+keep.update(p.stem for p in (src/"art").glob("*23.png") if p.stem!="pocket23")
+keep.update({'witness23','quiet23','return24','sidelight24','apogee24','temple24'})
+# The chapter uses the same geometry, turning cels and wet galley as the full edition.
+pivots=json.loads((src/'data/pivots.json').read_text('utf-8-sig'))
+keep.update(pivots)
+keep.update(row[0] for turns in pivots.values() for row in turns)
+keep.add('galleycell25')
+# The animated opening is selected in GDScript, independently of the stills
+# in book/001. A stale allow-list used to ship text over an empty screen.
+from required_art import prologue_textures
+keep.update(prologue_textures(src))
+def write(p,s):
+    p.parent.mkdir(parents=True,exist_ok=True)
+    if not p.exists() or p.read_bytes()!=s: p.write_bytes(s)
+def stage_one():
+    if stage.exists():
+        if not (stage/'.ST-DEMO').exists() or stage.is_symlink() or stage.resolve().parent!=root: raise ValueError(stage)
+    else:
+        stage.mkdir()
+        (stage/'.ST-DEMO').write_text('Generated by tools/demo.py')
+    premiere={k for k,v in json.loads((src/'data/museum.json').read_text('utf-8-sig'))['voices'].items() if k in {'e407fb09248b923dcc','66d65a368e602aac51','b46cc26bed1981e0f1'} and v.get('who')=='s'}
+    seen=set()
+    for file in src.rglob('*'):
+        rel=file.relative_to(src)
+        if rel.parts[0] in ('.godot','qa') or not file.is_file(): continue
+        if rel.parts[0]=='voices' and file.name.split('.')[0] not in premiere:continue
+        if rel.parts[0]=='art' and file.name.split('.')[0] not in keep: continue
+        if rel.parent.as_posix()=='data/book' and file.stem!='001':continue
+        if file.suffix in ('.tmp','.md','.bak'): continue
+        value=file.read_bytes()
+        if file.name=='export_presets.cfg':
+            value=value.replace(b'custom_features=""',b'custom_features="chapterone"').replace(b'../build/Win64/',b'../build/ChapterOne/')
+        if file.suffix=='.json':
+            data=json.loads(value)
+            if file.stem=='museum':
+                data['cast']={k:v for k,v in data['cast'].items() if k in data['first']}
+                data['life']=[v for v in data['life'] if v['chapter']=='001']
+                data['history']={}
+                data['voices']={k:v for k,v in data['voices'].items() if k in premiere}
+            if file.stem=='voices':data={k:v for k,v in data.items() if k in premiere}
+            if file.stem=='compat24':
+                playable=' '.join((src/('data/'+key+'.json')).read_text('utf-8-sig') for key in ['ch1','interiors','handling'])
+                data={k:v for k,v in data.items() if v in playable}
+            if file.stem=='compat25':
+                playable=' '.join((src/('data/'+key+'.json')).read_text('utf-8-sig') for key in ['book/001','ch1','interiors','handling'])
+                # The volume ledger now also carries nested maps keyed by
+                # chapter or evidence. Only text rows can be substring-tested.
+                ids={k for k,v in json.loads((src/'data/intersections.json').read_text('utf-8-sig')).items() if v.get('at')=='001'}
+                def applies(section,k,v):
+                    if section in ('lines','notes'):return isinstance(v,str) and v in playable
+                    if section in ('forks','chapter_rows'):return k=='001'
+                    if section=='outcomes':return k in ids
+                    if section in ('titles','sources','clippings'):return k.startswith('001.')
+                    raise ValueError('Unknown save migration table '+section)
+                data={section:{k:v for k,v in rows.items() if applies(section,k,v)} for section,rows in data.items()}
+            if file.stem=='compat23':
+                data['lines']={'001':data['lines']['001']}
+                targets={b.get('goal','') for b in json.loads((src/'data/book/001.json').read_text('utf8'))['beats']}
+                data['goals']={k:v for k,v in data['goals'].items() if k in targets}
+                data['holding'].pop('098',None)
+            if file.stem=='inspections':data={}
+            if file.stem=='catalogue25':
+                stage1=(src/'data/book/001.json').read_text('utf8')
+                data['names']={k:v for k,v in data['names'].items() if k in stage1}
+            if file.stem=='handling':data={k:data[k] for k in ('001','pair')}
+            if file.stem=='districts':data={'office':{'锚检站 · 晚班取物窗':'duo1','旧港 · 骑楼边援助小桌':'arc1b'}}
+            if file.stem=='meters':data={'1':data['1']}
+            if file.stem in ('routes','partners','streets'): data={'001':data['001']}
+            if file.stem=='intersections':data={k:v for k,v in data.items() if v['at']=='001'}
+            if file.stem in ('afters','threads','letters','rare','endings','rehearsals'):data={}
+            if file.stem=='stands':data={k:v for k,v in data.items() if k in keep}
+            if file.stem=='echoes':data={'echoes':[]}
+            if file.stem in ('cast','cast_visual','cast_titles'):data={k:v for k,v in data.items() if k in ['邢毓','项信生','何盛然','姜大娘','龚绮','尹七','老许','许其安','陶晚芹','蒲岸生','程晓弦']}
+            if file.stem=='cels':data={k:v for k,v in data.items() if k in keep}
+            value=json.dumps(data,ensure_ascii=False,separators=(',',':')).encode()
+        seen.add(rel.as_posix())
+        write(stage/rel,value)
+    from required_art import require_regions
+    require_regions(stage,demo=True)
+    ledger=stage/'.ST-index'
+    if ledger.exists():
+        for name in set(ledger.read_text(encoding="utf8").splitlines())-seen:
+            file=stage/name
+            if file.is_file() and file.resolve().is_relative_to(stage) and file.suffix in ('.png','.import','.gd','.json','.uid','.ttf','.ogg','.wav','.gdshader'): file.unlink()
+    ledger.write_text('\n'.join(sorted(seen)),encoding='utf-8')
+    assert [x.name for x in (stage/'data/book').glob('*.json')]==['001.json']
+    out.mkdir(parents=True, exist_ok=True)
+    print('demo source',len(seen),'files',flush=True)
+def invoke(step,*argv):
+    proc=subprocess.run([str(engine),'--headless','--path',str(stage),*argv],cwd=root,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,creationflags=subprocess.CREATE_NO_WINDOW)
+    log=proc.stdout.decode('utf8',errors='replace')
+    (root/'qa'/('demo_'+step+'.txt')).write_text(log,encoding='utf8')
+    if proc.returncode or 'ERROR:' in log:
+        print(log[-1800:])
+        sys.exit(1)
+    print('OK',step,flush=True)
+if __name__=='__main__':
+    if any(out.glob(game+".*")) and "--stage" not in sys.argv:raise FileExistsError("Use a new version directory: "+str(out))
+    if shutil.disk_usage(root).free<55*1024**3:raise OSError('D reserve: keep 50 GiB plus staging budget')
+    stage_one()
+    if '--stage' not in sys.argv:
+        invoke('import','--import')
+        invoke('export','--export-release','Windows Desktop',str(out/(game+'.exe')))
+        for f in out.glob(game+'.*'):
+            print(f.name, f.stat().st_size, hashlib.sha256(f.read_bytes()).hexdigest())
